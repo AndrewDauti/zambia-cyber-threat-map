@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "Zambia Cyber Threat Map",
-  "generated_at": "2026-12-15T01:48:41+00:00",
+  "generated_at": "2026-12-21T15:27:14+00:00",
   "sources": {
     "kev": {
       "id": "kev",
@@ -14,26 +14,26 @@
       "error": null,
       "reason": null,
       "stale_reason": null,
-      "retrieved_at": "2026-12-15T01:48:36+00:00",
+      "retrieved_at": "2026-12-21T15:27:08+00:00",
       "last_attempt_at": null,
       "data": {
-        "total": 1826,
-        "as_of": "2026-12-15",
+        "total": 1861,
+        "as_of": "2026-12-21",
         "ransomware_by_flag": [
           {
             "flag": "Unknown",
-            "count": 1462
+            "count": 1495
           },
           {
             "flag": "Known",
-            "count": 364
+            "count": 366
           }
         ],
-        "ransomware_known": 364,
-        "ransomware_other": 1462,
-        "ransomware_pct": 19.9,
-        "added_last_30_days": 45,
-        "added_last_90_days": 116,
+        "ransomware_known": 366,
+        "ransomware_other": 1495,
+        "ransomware_pct": 19.7,
+        "added_last_30_days": 71,
+        "added_last_90_days": 144,
         "by_month": [
           {
             "month": "2021-11",
@@ -281,33 +281,33 @@
           },
           {
             "month": "2026-12",
-            "count": 16
+            "count": 51
           }
         ],
         "top_vendors": [
           {
             "name": "Microsoft",
-            "count": 395,
+            "count": 396,
             "ransomware_known": 118
           },
           {
             "name": "Cisco",
-            "count": 105,
+            "count": 106,
             "ransomware_known": 7
           },
           {
             "name": "Apple",
-            "count": 96,
+            "count": 98,
             "ransomware_known": 0
           },
           {
             "name": "Adobe",
-            "count": 83,
+            "count": 84,
             "ransomware_known": 11
           },
           {
             "name": "Google",
-            "count": 77,
+            "count": 78,
             "ransomware_known": 0
           },
           {
@@ -317,7 +317,7 @@
           },
           {
             "name": "Apache",
-            "count": 43,
+            "count": 45,
             "ransomware_known": 8
           },
           {
@@ -327,7 +327,7 @@
           },
           {
             "name": "Fortinet",
-            "count": 33,
+            "count": 34,
             "ransomware_known": 14
           },
           {
@@ -340,12 +340,12 @@
           {
             "vendor": "Microsoft",
             "product": "Windows",
-            "count": 176
+            "count": 177
           },
           {
             "vendor": "Apple",
             "product": "Multiple Products",
-            "count": 55
+            "count": 57
           },
           {
             "vendor": "Google",
@@ -413,12 +413,12 @@
           "by_vendor": [
             {
               "name": "Microsoft",
-              "count": 395,
+              "count": 396,
               "ransomware_known": 118
             },
             {
               "name": "Cisco",
-              "count": 105,
+              "count": 106,
               "ransomware_known": 7
             },
             {
@@ -428,7 +428,7 @@
             },
             {
               "name": "Apache",
-              "count": 43,
+              "count": 45,
               "ransomware_known": 8
             },
             {
@@ -438,7 +438,7 @@
             },
             {
               "name": "Fortinet",
-              "count": 33,
+              "count": 34,
               "ransomware_known": 14
             },
             {
@@ -449,7 +449,7 @@
             {
               "name": "VMware",
               "count": 26,
-              "ransomware_known": 9
+              "ransomware_known": 10
             },
             {
               "name": "SonicWall",
@@ -463,7 +463,7 @@
             },
             {
               "name": "SAP",
-              "count": 15,
+              "count": 16,
               "ransomware_known": 3
             },
             {
@@ -472,14 +472,14 @@
               "ransomware_known": 8
             },
             {
+              "name": "F5",
+              "count": 11,
+              "ransomware_known": 4
+            },
+            {
               "name": "SolarWinds",
               "count": 11,
               "ransomware_known": 2
-            },
-            {
-              "name": "F5",
-              "count": 10,
-              "ransomware_known": 4
             },
             {
               "name": "IBM",
@@ -512,6 +512,16 @@
               "ransomware_known": 2
             },
             {
+              "name": "Veeam",
+              "count": 6,
+              "ransomware_known": 4
+            },
+            {
+              "name": "Barracuda Networks",
+              "count": 4,
+              "ransomware_known": 0
+            },
+            {
               "name": "ConnectWise",
               "count": 4,
               "ransomware_known": 2
@@ -522,19 +532,9 @@
               "ransomware_known": 2
             },
             {
-              "name": "Veeam",
-              "count": 4,
-              "ransomware_known": 4
-            },
-            {
               "name": "WatchGuard",
               "count": 4,
               "ransomware_known": 1
-            },
-            {
-              "name": "Barracuda Networks",
-              "count": 3,
-              "ransomware_known": 0
             },
             {
               "name": "Qlik",
@@ -552,8 +552,8 @@
               "ransomware_known": 0
             }
           ],
-          "total": 874,
-          "ransomware_known": 249
+          "total": 884,
+          "ransomware_known": 250
         },
         "edge": {
           "rule": "Exact vendorProject match against the edge and remote-access list.",
@@ -575,7 +575,7 @@
           "by_vendor": [
             {
               "name": "Cisco",
-              "count": 105,
+              "count": 106,
               "ransomware_known": 7
             },
             {
@@ -585,7 +585,7 @@
             },
             {
               "name": "Fortinet",
-              "count": 33,
+              "count": 34,
               "ransomware_known": 14
             },
             {
@@ -605,7 +605,7 @@
             },
             {
               "name": "F5",
-              "count": 10,
+              "count": 11,
               "ransomware_known": 4
             },
             {
@@ -624,14 +624,14 @@
               "ransomware_known": 2
             },
             {
+              "name": "Barracuda Networks",
+              "count": 4,
+              "ransomware_known": 0
+            },
+            {
               "name": "WatchGuard",
               "count": 4,
               "ransomware_known": 1
-            },
-            {
-              "name": "Barracuda Networks",
-              "count": 3,
-              "ransomware_known": 0
             },
             {
               "name": "Pulse Secure",
@@ -642,7 +642,7 @@
           "ransomware_by_vendor": [
             {
               "name": "Fortinet",
-              "count": 33,
+              "count": 34,
               "ransomware_known": 14
             },
             {
@@ -657,7 +657,7 @@
             },
             {
               "name": "Cisco",
-              "count": 105,
+              "count": 106,
               "ransomware_known": 7
             },
             {
@@ -672,7 +672,7 @@
             },
             {
               "name": "F5",
-              "count": 10,
+              "count": 11,
               "ransomware_known": 4
             },
             {
@@ -691,93 +691,93 @@
               "ransomware_known": 1
             }
           ],
-          "total": 279,
+          "total": 283,
           "ransomware_known": 68
         },
         "microsoft": {
-          "total": 395,
+          "total": 396,
           "ransomware_known": 118,
           "exchange": 19,
           "exchange_rule": "vendorProject is Microsoft and the product is 'Exchange', starts with 'Exchange ', or contains 'Exchange Server'. Internet Key Exchange is not counted."
         },
         "recent": [
           {
-            "cve": "CVE-2026-140097",
-            "vendor": "Vite",
-            "product": "Vite",
-            "name": "Vite Improper Encoding or Escaping of Output Vulnerability",
-            "date_added": "2026-12-11",
+            "cve": "CVE-2026-155117",
+            "vendor": "Mitel",
+            "product": "MiCollab",
+            "name": "Mitel MiCollab Untrusted Search Path Vulnerability",
+            "date_added": "2026-12-18",
             "ransomware": "Unknown",
-            "description": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution."
+            "description": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files."
           },
           {
-            "cve": "CVE-2026-147577",
-            "vendor": "Fortinet",
-            "product": "FortiAnalyzer and FortiManager",
-            "name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
-            "date_added": "2026-12-10",
+            "cve": "CVE-2026-155112",
+            "vendor": "Mitel",
+            "product": "MiCollab",
+            "name": "Mitel MiCollab OS Command Injection Vulnerability",
+            "date_added": "2026-12-18",
             "ransomware": "Unknown",
-            "description": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests."
+            "description": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker to achieve remote code execution, impacting the confidentiality, integrity, and availability of the system."
           },
           {
-            "cve": "CVE-2026-136858",
-            "vendor": "JetBrains",
-            "product": "TeamCity",
-            "name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
-            "date_added": "2026-12-10",
+            "cve": "CVE-2026-155111",
+            "vendor": "Mitel",
+            "product": "MiCollab",
+            "name": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+            "date_added": "2026-12-18",
             "ransomware": "Unknown",
-            "description": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts."
+            "description": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in access to sensitive information, modification of system configuration and application data, and disruption of services."
           },
           {
-            "cve": "CVE-2026-105519",
-            "vendor": "Microsoft",
-            "product": "Windows",
-            "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
-            "date_added": "2026-12-10",
+            "cve": "CVE-2026-152079",
+            "vendor": "Acronis",
+            "product": "Acronis Backup",
+            "name": "Acronis Backup OS Command Injection Vulnerability",
+            "date_added": "2026-12-18",
             "ransomware": "Unknown",
-            "description": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint."
+            "description": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation."
           },
           {
-            "cve": "CVE-2026-0342",
-            "vendor": "Palo Alto Networks",
-            "product": "PAN-OS",
-            "name": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
-            "date_added": "2026-12-10",
+            "cve": "CVE-2026-152070",
+            "vendor": "Acronis",
+            "product": "Acronis Backup",
+            "name": "Acronis Backup Improper Authorization Vulnerability",
+            "date_added": "2026-12-18",
             "ransomware": "Unknown",
-            "description": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services."
+            "description": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation."
           },
           {
-            "cve": "CVE-2026-52910",
-            "vendor": "Linux",
-            "product": "Kernel",
-            "name": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
-            "date_added": "2026-12-09",
+            "cve": "CVE-2026-146888",
+            "vendor": "Mitel",
+            "product": "MiCollab",
+            "name": "Mitel MiCollab OS Command Injection Vulnerability",
+            "date_added": "2026-12-18",
             "ransomware": "Unknown",
-            "description": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution."
+            "description": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input."
           },
           {
-            "cve": "CVE-2026-23871",
-            "vendor": "Meta Platforms",
-            "product": "WhatsApp",
-            "name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
-            "date_added": "2026-12-09",
+            "cve": "CVE-2026-146879",
+            "vendor": "Mitel",
+            "product": "MiCollab",
+            "name": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+            "date_added": "2026-12-18",
             "ransomware": "Unknown",
-            "description": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread."
+            "description": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata."
           },
           {
-            "cve": "CVE-2026-145717",
-            "vendor": "F5",
-            "product": "BIG-IP APM",
-            "name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
-            "date_added": "2026-12-09",
+            "cve": "CVE-2026-146868",
+            "vendor": "Mitel",
+            "product": "MiCollab and MiVoice",
+            "name": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+            "date_added": "2026-12-18",
             "ransomware": "Unknown",
-            "description": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code."
+            "description": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modification of system configuration and application data, and disruption of services."
           }
         ],
-        "catalog_version": "2026.12.11",
-        "date_released": "2026-12-11T20:18:40.5654Z",
+        "catalog_version": "2026.12.18",
+        "date_released": "2026-12-18T19:46:51.5617Z",
         "title": "CISA Catalog of Known Exploited Vulnerabilities",
-        "count_reported": 1826
+        "count_reported": 1861
       }
     },
     "dshield": {
@@ -791,31 +791,31 @@
       "error": null,
       "reason": null,
       "stale_reason": null,
-      "retrieved_at": "2026-12-15T01:48:36+00:00",
+      "retrieved_at": "2026-12-21T15:27:08+00:00",
       "last_attempt_at": null,
       "data": {
         "endpoint": "https://isc.sans.edu/api/country/?json",
         "countries": [
           {
             "iso2": "US",
-            "sources": 48581,
-            "reports": 221493841,
-            "targets": 4953237,
-            "persistence": 279.1482
+            "sources": 48577,
+            "reports": 209654953,
+            "targets": 4952683,
+            "persistence": 279.1655
           },
           {
             "iso2": "CN",
             "sources": 29367,
-            "reports": 12371121,
+            "reports": 12347657,
             "targets": 717255,
-            "persistence": 312.042
+            "persistence": 312.0419
           },
           {
             "iso2": "RU",
-            "sources": 8851,
-            "reports": 8196676,
-            "targets": 116302,
-            "persistence": 178.6107
+            "sources": 8844,
+            "reports": 7215983,
+            "targets": 116245,
+            "persistence": 178.731
           },
           {
             "iso2": "CA",
@@ -826,10 +826,10 @@
           },
           {
             "iso2": "PK",
-            "sources": 6109,
-            "reports": 5911941,
-            "targets": 117154,
-            "persistence": 169.2146
+            "sources": 6107,
+            "reports": 5387258,
+            "targets": 117073,
+            "persistence": 169.2602
           },
           {
             "iso2": "BR",
@@ -840,17 +840,17 @@
           },
           {
             "iso2": "GB",
-            "sources": 5936,
-            "reports": 30679841,
-            "targets": 1040708,
-            "persistence": 442.1826
+            "sources": 5935,
+            "reports": 30640165,
+            "targets": 1040676,
+            "persistence": 442.2532
           },
           {
             "iso2": "DE",
-            "sources": 5261,
-            "reports": 23098092,
-            "targets": 442785,
-            "persistence": 229.4847
+            "sources": 5260,
+            "reports": 22682801,
+            "targets": 442432,
+            "persistence": 229.5253
           },
           {
             "iso2": "UA",
@@ -861,17 +861,17 @@
           },
           {
             "iso2": "NL",
-            "sources": 4611,
-            "reports": 37992829,
-            "targets": 223939,
-            "persistence": 246.6786
+            "sources": 4607,
+            "reports": 36994366,
+            "targets": 223864,
+            "persistence": 246.8628
           },
           {
             "iso2": "IN",
-            "sources": 4378,
-            "reports": 3364429,
-            "targets": 98698,
-            "persistence": 222.227
+            "sources": 4377,
+            "reports": 3069063,
+            "targets": 98695,
+            "persistence": 222.2737
           },
           {
             "iso2": "AR",
@@ -882,10 +882,10 @@
           },
           {
             "iso2": "FR",
-            "sources": 3656,
-            "reports": 45550194,
-            "targets": 195065,
-            "persistence": 214.0656
+            "sources": 3655,
+            "reports": 45479872,
+            "targets": 195056,
+            "persistence": 214.0985
           },
           {
             "iso2": "KR",
@@ -903,10 +903,10 @@
           },
           {
             "iso2": "SG",
-            "sources": 2480,
-            "reports": 11889939,
-            "targets": 209476,
-            "persistence": 214.2052
+            "sources": 2479,
+            "reports": 10556739,
+            "targets": 209475,
+            "persistence": 214.2804
           },
           {
             "iso2": "HK",
@@ -917,10 +917,10 @@
           },
           {
             "iso2": "ID",
-            "sources": 2143,
-            "reports": 2536537,
-            "targets": 47587,
-            "persistence": 215.9781
+            "sources": 2142,
+            "reports": 2482006,
+            "targets": 47585,
+            "persistence": 216.0584
           },
           {
             "iso2": "TW",
@@ -939,16 +939,16 @@
           {
             "iso2": "VN",
             "sources": 1651,
-            "reports": 2728341,
-            "targets": 46579,
-            "persistence": 262.2223
+            "reports": 2036889,
+            "targets": 46577,
+            "persistence": 262.2205
           },
           {
             "iso2": "CH",
             "sources": 1586,
-            "reports": 7474179,
-            "targets": 47530,
-            "persistence": 277.1955
+            "reports": 7343622,
+            "targets": 47528,
+            "persistence": 277.1936
           },
           {
             "iso2": "MX",
@@ -1008,10 +1008,10 @@
           },
           {
             "iso2": "BG",
-            "sources": 1043,
-            "reports": 66371822,
-            "targets": 85854,
-            "persistence": 126.9885
+            "sources": 1035,
+            "reports": 65330528,
+            "targets": 85408,
+            "persistence": 127.9159
           },
           {
             "iso2": "BE",
@@ -1036,10 +1036,10 @@
           },
           {
             "iso2": "IT",
-            "sources": 930,
-            "reports": 1677554,
-            "targets": 15328,
-            "persistence": 217.5731
+            "sources": 929,
+            "reports": 1637180,
+            "targets": 15327,
+            "persistence": 217.7255
           },
           {
             "iso2": "IR",
@@ -1073,8 +1073,8 @@
             "iso2": "PH",
             "sources": 788,
             "reports": 1232881,
-            "targets": 19443,
-            "persistence": 255.3629
+            "targets": 19426,
+            "persistence": 255.3591
           },
           {
             "iso2": "PT",
@@ -1121,9 +1121,9 @@
           {
             "iso2": "RO",
             "sources": 502,
-            "reports": 6096475,
-            "targets": 15875,
-            "persistence": 195.4064
+            "reports": 5273070,
+            "targets": 15850,
+            "persistence": 195.3944
           },
           {
             "iso2": "LT",
@@ -1144,7 +1144,7 @@
             "sources": 487,
             "reports": 2475145,
             "targets": 12445,
-            "persistence": 244.3758
+            "persistence": 244.3696
           },
           {
             "iso2": "IE",
@@ -1212,9 +1212,9 @@
           {
             "iso2": "DK",
             "sources": 301,
-            "reports": 8124668,
+            "reports": 8108397,
             "targets": 2750,
-            "persistence": 231.2724
+            "persistence": 231.2425
           },
           {
             "iso2": "HU",
@@ -1987,13 +1987,6 @@
             "persistence": 363.75
           },
           {
-            "iso2": "SO",
-            "sources": 8,
-            "reports": 247274,
-            "targets": 23,
-            "persistence": 79.125
-          },
-          {
             "iso2": "BB",
             "sources": 7,
             "reports": 455,
@@ -2006,6 +1999,13 @@
             "reports": 8074,
             "targets": 655,
             "persistence": 26.8571
+          },
+          {
+            "iso2": "SO",
+            "sources": 7,
+            "reports": 185930,
+            "targets": 22,
+            "persistence": 90.0
           },
           {
             "iso2": "BM",
@@ -2106,6 +2106,13 @@
             "persistence": 161.5
           },
           {
+            "iso2": "XX",
+            "sources": 4,
+            "reports": 1585426,
+            "targets": 11,
+            "persistence": 463.5
+          },
+          {
             "iso2": "AI",
             "sources": 3,
             "reports": 15791,
@@ -2167,13 +2174,6 @@
             "reports": 761,
             "targets": 9,
             "persistence": 131.0
-          },
-          {
-            "iso2": "XX",
-            "sources": 3,
-            "reports": 496007,
-            "targets": 7,
-            "persistence": 453.3333
           },
           {
             "iso2": "GD",
@@ -2261,9 +2261,9 @@
           }
         ],
         "country_rows": 209,
-        "total_sources": 196447,
-        "total_reports": 602295610,
-        "total_targets": 10436028,
+        "total_sources": 196415,
+        "total_reports": 584005755,
+        "total_targets": 10434371,
         "unknown_country_sources": 1,
         "unknown_country_reports": 82,
         "unknown_country_targets": 1,
@@ -2287,7 +2287,7 @@
       "error": null,
       "reason": null,
       "stale_reason": null,
-      "retrieved_at": "2026-12-15T01:48:38+00:00",
+      "retrieved_at": "2026-12-21T15:27:11+00:00",
       "last_attempt_at": null,
       "data": {
         "feed_updated": "2026-03-04 14:28:39 UTC",
@@ -2339,101 +2339,101 @@
       "error": null,
       "reason": null,
       "stale_reason": null,
-      "retrieved_at": "2026-12-15T01:48:39+00:00",
+      "retrieved_at": "2026-12-21T15:27:11+00:00",
       "last_attempt_at": null,
       "data": {
-        "total": 36038,
-        "unknown_country": 8650,
-        "unknown_sector": 2179,
-        "global_finance": 2010,
+        "total": 36680,
+        "unknown_country": 8844,
+        "unknown_sector": 2299,
+        "global_finance": 2050,
         "by_country": [
           {
             "iso2": "US",
-            "count": 12038
+            "count": 12246
           },
           {
             "iso2": "GB",
-            "count": 1331
+            "count": 1360
           },
           {
             "iso2": "DE",
-            "count": 1275
+            "count": 1283
           },
           {
             "iso2": "CA",
-            "count": 1242
+            "count": 1257
           },
           {
             "iso2": "IT",
-            "count": 795
+            "count": 803
           },
           {
             "iso2": "FR",
-            "count": 780
+            "count": 792
           },
           {
             "iso2": "BR",
-            "count": 644
+            "count": 677
           },
           {
             "iso2": "IN",
-            "count": 605
+            "count": 615
           },
           {
             "iso2": "AU",
-            "count": 583
+            "count": 592
           },
           {
             "iso2": "ES",
-            "count": 566
+            "count": 575
           },
           {
             "iso2": "JP",
-            "count": 383
+            "count": 387
           },
           {
             "iso2": "MX",
-            "count": 374
+            "count": 380
           },
           {
             "iso2": "CH",
-            "count": 306
-          },
-          {
-            "iso2": "TH",
-            "count": 252
+            "count": 318
           },
           {
             "iso2": "TW",
-            "count": 251
+            "count": 255
+          },
+          {
+            "iso2": "TH",
+            "count": 253
           },
           {
             "iso2": "AR",
-            "count": 237
+            "count": 238
           },
           {
             "iso2": "AE",
-            "count": 221
+            "count": 232
           },
           {
             "iso2": "SG",
-            "count": 216
+            "count": 220
           },
           {
             "iso2": "NL",
-            "count": 212
+            "count": 215
           },
           {
             "iso2": "TR",
-            "count": 205
+            "count": 209
           },
           {
             "iso2": "IL",
-            "count": 198
+            "count": 201
           },
           {
             "iso2": "BE",
-            "count": 196
+            "count": 199
           },
           {
             "iso2": "MY",
@@ -2441,35 +2441,35 @@
           },
           {
             "iso2": "SE",
-            "count": 187
+            "count": 188
           },
           {
             "iso2": "KR",
-            "count": 176
+            "count": 177
+          },
+          {
+            "iso2": "CO",
+            "count": 173
           },
           {
             "iso2": "ID",
             "count": 173
           },
           {
-            "iso2": "CO",
-            "count": 172
-          },
-          {
             "iso2": "CN",
-            "count": 164
+            "count": 166
           },
           {
             "iso2": "AT",
-            "count": 154
+            "count": 156
           },
           {
             "iso2": "ZA",
-            "count": 149
+            "count": 151
           },
           {
             "iso2": "PL",
-            "count": 148
+            "count": 150
           },
           {
             "iso2": "HK",
@@ -2477,7 +2477,7 @@
           },
           {
             "iso2": "PH",
-            "count": 117
+            "count": 120
           },
           {
             "iso2": "CZ",
@@ -2485,35 +2485,35 @@
           },
           {
             "iso2": "CL",
-            "count": 103
+            "count": 104
           },
           {
             "iso2": "PT",
-            "count": 102
+            "count": 103
+          },
+          {
+            "iso2": "SA",
+            "count": 100
+          },
+          {
+            "iso2": "DK",
+            "count": 99
           },
           {
             "iso2": "PE",
             "count": 99
           },
           {
-            "iso2": "SA",
+            "iso2": "VN",
             "count": 97
           },
           {
-            "iso2": "VN",
-            "count": 96
-          },
-          {
-            "iso2": "DK",
-            "count": 96
-          },
-          {
             "iso2": "IE",
-            "count": 91
+            "count": 92
           },
           {
             "iso2": "RU",
-            "count": 87
+            "count": 89
           },
           {
             "iso2": "EG",
@@ -2521,7 +2521,7 @@
           },
           {
             "iso2": "RO",
-            "count": 78
+            "count": 79
           },
           {
             "iso2": "NO",
@@ -2529,23 +2529,23 @@
           },
           {
             "iso2": "NZ",
-            "count": 68
+            "count": 70
           },
           {
             "iso2": "GR",
-            "count": 55
+            "count": 57
           },
           {
             "iso2": "FI",
+            "count": 53
+          },
+          {
+            "iso2": "BG",
             "count": 50
           },
           {
             "iso2": "PK",
             "count": 49
-          },
-          {
-            "iso2": "BG",
-            "count": 48
           },
           {
             "iso2": "EC",
@@ -2561,7 +2561,11 @@
           },
           {
             "iso2": "MA",
-            "count": 36
+            "count": 37
+          },
+          {
+            "iso2": "HR",
+            "count": 34
           },
           {
             "iso2": "HU",
@@ -2569,10 +2573,6 @@
           },
           {
             "iso2": "DO",
-            "count": 33
-          },
-          {
-            "iso2": "HR",
             "count": 33
           },
           {
@@ -2588,12 +2588,20 @@
             "count": 30
           },
           {
+            "iso2": "JO",
+            "count": 27
+          },
+          {
             "iso2": "NG",
             "count": 27
           },
           {
             "iso2": "SK",
             "count": 27
+          },
+          {
+            "iso2": "KW",
+            "count": 26
           },
           {
             "iso2": "QA",
@@ -2608,28 +2616,20 @@
             "count": 25
           },
           {
-            "iso2": "JO",
-            "count": 25
+            "iso2": "UY",
+            "count": 24
+          },
+          {
+            "iso2": "CY",
+            "count": 24
           },
           {
             "iso2": "PA",
             "count": 24
           },
           {
-            "iso2": "KW",
-            "count": 24
-          },
-          {
             "iso2": "CR",
             "count": 24
-          },
-          {
-            "iso2": "CY",
-            "count": 23
-          },
-          {
-            "iso2": "UY",
-            "count": 23
           },
           {
             "iso2": "GT",
@@ -2669,7 +2669,7 @@
           },
           {
             "iso2": "TZ",
-            "count": 14
+            "count": 15
           },
           {
             "iso2": "UA",
@@ -2712,6 +2712,14 @@
             "count": 11
           },
           {
+            "iso2": "BH",
+            "count": 10
+          },
+          {
+            "iso2": "BB",
+            "count": 10
+          },
+          {
             "iso2": "MU",
             "count": 10
           },
@@ -2744,12 +2752,8 @@
             "count": 9
           },
           {
-            "iso2": "BH",
-            "count": 9
-          },
-          {
-            "iso2": "BB",
-            "count": 9
+            "iso2": "ZM",
+            "count": 8
           },
           {
             "iso2": "LV",
@@ -2780,12 +2784,12 @@
             "count": 7
           },
           {
-            "iso2": "ZM",
+            "iso2": "SJ",
             "count": 7
           },
           {
-            "iso2": "SJ",
-            "count": 7
+            "iso2": "AD",
+            "count": 6
           },
           {
             "iso2": "GA",
@@ -2817,10 +2821,6 @@
           },
           {
             "iso2": "AL",
-            "count": 5
-          },
-          {
-            "iso2": "AD",
             "count": 5
           },
           {
@@ -2862,6 +2862,10 @@
           {
             "iso2": "TV",
             "count": 5
+          },
+          {
+            "iso2": "MZ",
+            "count": 4
           },
           {
             "iso2": "CU",
@@ -2916,15 +2920,15 @@
             "count": 4
           },
           {
+            "iso2": "KY",
+            "count": 3
+          },
+          {
             "iso2": "BJ",
             "count": 3
           },
           {
             "iso2": "AI",
-            "count": 3
-          },
-          {
-            "iso2": "MZ",
             "count": 3
           },
           {
@@ -3001,10 +3005,6 @@
           },
           {
             "iso2": "CW",
-            "count": 2
-          },
-          {
-            "iso2": "KY",
             "count": 2
           },
           {
@@ -3135,51 +3135,51 @@
         "by_sector": [
           {
             "sector": "Professional Services",
-            "count": 6484
+            "count": 6561
           },
           {
             "sector": "Manufacturing",
-            "count": 6143
+            "count": 6202
           },
           {
             "sector": "Technology",
-            "count": 4443
+            "count": 4518
           },
           {
             "sector": "Healthcare",
-            "count": 3136
+            "count": 3216
           },
           {
             "sector": "Retail & E-Commerce",
-            "count": 2541
+            "count": 2585
           },
           {
             "sector": "Not Found",
-            "count": 2176
+            "count": 2296
           },
           {
             "sector": "Financial Services",
-            "count": 2010
+            "count": 2050
           },
           {
             "sector": "Transportation",
-            "count": 1610
+            "count": 1625
           },
           {
             "sector": "Education",
-            "count": 1539
+            "count": 1553
           },
           {
             "sector": "Government & Defense",
-            "count": 1488
+            "count": 1511
           },
           {
             "sector": "Agriculture and Food Production",
-            "count": 1412
+            "count": 1427
           },
           {
-            "sector": "Energy & Utilities",
-            "count": 1069
+            "sector": "Other",
+            "count": 1095
           }
         ],
         "by_year": [
@@ -3237,13 +3237,13 @@
           },
           {
             "year": "2026",
-            "count": 11295
+            "count": 11937
           }
         ],
         "top_groups": [
           {
             "name": "qilin",
-            "count": 2787
+            "count": 2798
           },
           {
             "name": "lockbit3",
@@ -3255,7 +3255,7 @@
           },
           {
             "name": "play",
-            "count": 1373
+            "count": 1382
           },
           {
             "name": "clop",
@@ -3263,11 +3263,11 @@
           },
           {
             "name": "thegentlemen",
-            "count": 1254
+            "count": 1284
           },
           {
             "name": "incransom",
-            "count": 1094
+            "count": 1102
           },
           {
             "name": "lockbit2",
@@ -3278,19 +3278,19 @@
             "count": 842
           },
           {
-            "name": "alphv",
-            "count": 731
+            "name": "N0n",
+            "count": 739
           }
         ],
-        "other_groups": 21863,
-        "distinct_groups": 407,
+        "other_groups": 22439,
+        "distinct_groups": 411,
         "africa": {
-          "total": 539,
-          "finance": 71,
+          "total": 545,
+          "finance": 72,
           "by_country": [
             {
               "iso2": "ZA",
-              "count": 149
+              "count": 151
             },
             {
               "iso2": "EG",
@@ -3298,7 +3298,7 @@
             },
             {
               "iso2": "MA",
-              "count": 36
+              "count": 37
             },
             {
               "iso2": "KE",
@@ -3318,7 +3318,7 @@
             },
             {
               "iso2": "TZ",
-              "count": 14
+              "count": 15
             },
             {
               "iso2": "GH",
@@ -3345,6 +3345,10 @@
               "count": 9
             },
             {
+              "iso2": "ZM",
+              "count": 8
+            },
+            {
               "iso2": "ET",
               "count": 7
             },
@@ -3361,10 +3365,6 @@
               "count": 7
             },
             {
-              "iso2": "ZM",
-              "count": 7
-            },
-            {
               "iso2": "GA",
               "count": 6
             },
@@ -3377,15 +3377,15 @@
               "count": 5
             },
             {
+              "iso2": "MZ",
+              "count": 4
+            },
+            {
               "iso2": "SD",
               "count": 4
             },
             {
               "iso2": "BJ",
-              "count": 3
-            },
-            {
-              "iso2": "MZ",
               "count": 3
             },
             {
@@ -3468,41 +3468,41 @@
           "by_sector": [
             {
               "sector": "Financial Services",
-              "count": 71
+              "count": 72
             },
             {
               "sector": "Professional Services",
               "count": 66
             },
             {
+              "sector": "Government & Defense",
+              "count": 56
+            },
+            {
               "sector": "Technology",
               "count": 56
             },
             {
-              "sector": "Government & Defense",
-              "count": 55
-            },
-            {
               "sector": "Manufacturing",
-              "count": 53
+              "count": 54
             },
             {
               "sector": "Healthcare",
-              "count": 38
+              "count": 39
             },
             {
               "sector": "Transportation",
-              "count": 38
+              "count": 39
             },
             {
               "sector": "Energy & Utilities",
-              "count": 34
+              "count": 35
             }
           ],
           "top_groups": [
             {
               "name": "thegentlemen",
-              "count": 43
+              "count": 44
             },
             {
               "name": "lockbit3",
@@ -3523,7 +3523,7 @@
           ]
         },
         "zambia": {
-          "total": 7,
+          "total": 8,
           "by_sector": [
             {
               "sector": "Financial Services",
@@ -3532,6 +3532,10 @@
             {
               "sector": "Government & Defense",
               "count": 2
+            },
+            {
+              "sector": "Energy & Utilities",
+              "count": 1
             },
             {
               "sector": "Healthcare",
@@ -3556,6 +3560,10 @@
               "count": 2
             },
             {
+              "name": "medusalocker",
+              "count": 1
+            },
+            {
               "name": "krybit",
               "count": 1
             },
@@ -3574,12 +3582,12 @@
               "count": 4
             },
             {
-              "year": "2024",
+              "year": "2026",
               "count": 2
             },
             {
-              "year": "2026",
-              "count": 1
+              "year": "2024",
+              "count": 2
             }
           ]
         },
@@ -3598,7 +3606,7 @@
       "error": null,
       "reason": "ABUSECH_AUTH_KEY is not set",
       "stale_reason": null,
-      "retrieved_at": "2026-12-15T01:48:41+00:00",
+      "retrieved_at": "2026-12-21T15:27:14+00:00",
       "last_attempt_at": null,
       "data": null
     },
@@ -3613,7 +3621,7 @@
       "error": null,
       "reason": "ABUSECH_AUTH_KEY is not set",
       "stale_reason": null,
-      "retrieved_at": "2026-12-15T01:48:41+00:00",
+      "retrieved_at": "2026-12-21T15:27:14+00:00",
       "last_attempt_at": null,
       "data": null
     }
@@ -3694,7 +3702,7 @@
       "dshield_sources": 12,
       "dshield_reports": 15380,
       "dshield_targets": 69,
-      "ransomware_victims": 5,
+      "ransomware_victims": 6,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -3774,7 +3782,7 @@
       "dshield_sources": 3918,
       "dshield_reports": 393662,
       "dshield_targets": 46375,
-      "ransomware_victims": 237,
+      "ransomware_victims": 238,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -3822,7 +3830,7 @@
       "dshield_sources": 1095,
       "dshield_reports": 1612055,
       "dshield_targets": 16257,
-      "ransomware_victims": 583,
+      "ransomware_victims": 592,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -3838,7 +3846,7 @@
       "dshield_sources": 331,
       "dshield_reports": 256108,
       "dshield_targets": 3002,
-      "ransomware_victims": 154,
+      "ransomware_victims": 156,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -3886,7 +3894,7 @@
       "dshield_sources": 54,
       "dshield_reports": 1984,
       "dshield_targets": 359,
-      "ransomware_victims": 9,
+      "ransomware_victims": 10,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -3918,7 +3926,7 @@
       "dshield_sources": 7,
       "dshield_reports": 455,
       "dshield_targets": 25,
-      "ransomware_victims": 9,
+      "ransomware_victims": 10,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -3950,7 +3958,7 @@
       "dshield_sources": 1009,
       "dshield_reports": 4370652,
       "dshield_targets": 153102,
-      "ransomware_victims": 196,
+      "ransomware_victims": 199,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -4110,7 +4118,7 @@
       "dshield_sources": 6050,
       "dshield_reports": 5315772,
       "dshield_targets": 99283,
-      "ransomware_victims": 644,
+      "ransomware_victims": 677,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -4155,10 +4163,10 @@
       "label": "Bulgaria",
       "region": "Europe",
       "subregion": "Eastern Europe",
-      "dshield_sources": 1043,
-      "dshield_reports": 66371822,
-      "dshield_targets": 85854,
-      "ransomware_victims": 48,
+      "dshield_sources": 1035,
+      "dshield_reports": 65330528,
+      "dshield_targets": 85408,
+      "ransomware_victims": 50,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -4254,7 +4262,7 @@
       "dshield_sources": 6626,
       "dshield_reports": 41117242,
       "dshield_targets": 83882,
-      "ransomware_victims": 1242,
+      "ransomware_victims": 1257,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -4270,7 +4278,7 @@
       "dshield_sources": 8,
       "dshield_reports": 381,
       "dshield_targets": 45,
-      "ransomware_victims": 2,
+      "ransomware_victims": 3,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -4318,7 +4326,7 @@
       "dshield_sources": 846,
       "dshield_reports": 229569,
       "dshield_targets": 10553,
-      "ransomware_victims": 103,
+      "ransomware_victims": 104,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -4332,9 +4340,9 @@
       "region": "Asia",
       "subregion": "Eastern Asia",
       "dshield_sources": 29367,
-      "dshield_reports": 12371121,
+      "dshield_reports": 12347657,
       "dshield_targets": 717255,
-      "ransomware_victims": 164,
+      "ransomware_victims": 166,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -4382,7 +4390,7 @@
       "dshield_sources": 1006,
       "dshield_reports": 177068,
       "dshield_targets": 16692,
-      "ransomware_victims": 172,
+      "ransomware_victims": 173,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -4478,7 +4486,7 @@
       "dshield_sources": 86,
       "dshield_reports": 29928,
       "dshield_targets": 566,
-      "ransomware_victims": 33,
+      "ransomware_victims": 34,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -4526,7 +4534,7 @@
       "dshield_sources": 76,
       "dshield_reports": 37341,
       "dshield_targets": 921,
-      "ransomware_victims": 23,
+      "ransomware_victims": 24,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -4572,9 +4580,9 @@
       "region": "Europe",
       "subregion": "Northern Europe",
       "dshield_sources": 301,
-      "dshield_reports": 8124668,
+      "dshield_reports": 8108397,
       "dshield_targets": 2750,
-      "ransomware_victims": 96,
+      "ransomware_victims": 99,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -4814,7 +4822,7 @@
       "dshield_sources": 558,
       "dshield_reports": 593144,
       "dshield_targets": 7547,
-      "ransomware_victims": 50,
+      "ransomware_victims": 53,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -4827,10 +4835,10 @@
       "label": "France",
       "region": "Europe",
       "subregion": "Western Europe",
-      "dshield_sources": 3656,
-      "dshield_reports": 45550194,
-      "dshield_targets": 195065,
-      "ransomware_victims": 780,
+      "dshield_sources": 3655,
+      "dshield_reports": 45479872,
+      "dshield_targets": 195056,
+      "ransomware_victims": 792,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -4939,10 +4947,10 @@
       "label": "Germany",
       "region": "Europe",
       "subregion": "Western Europe",
-      "dshield_sources": 5261,
-      "dshield_reports": 23098092,
-      "dshield_targets": 442785,
-      "ransomware_victims": 1275,
+      "dshield_sources": 5260,
+      "dshield_reports": 22682801,
+      "dshield_targets": 442432,
+      "ransomware_victims": 1283,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -4990,7 +4998,7 @@
       "dshield_sources": 935,
       "dshield_reports": 694868,
       "dshield_targets": 5665,
-      "ransomware_victims": 55,
+      "ransomware_victims": 57,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -5259,10 +5267,10 @@
       "label": "India",
       "region": "Asia",
       "subregion": "Southern Asia",
-      "dshield_sources": 4378,
-      "dshield_reports": 3364429,
-      "dshield_targets": 98698,
-      "ransomware_victims": 605,
+      "dshield_sources": 4377,
+      "dshield_reports": 3069063,
+      "dshield_targets": 98695,
+      "ransomware_victims": 615,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -5275,9 +5283,9 @@
       "label": "Indonesia",
       "region": "Asia",
       "subregion": "South-eastern Asia",
-      "dshield_sources": 2143,
-      "dshield_reports": 2536537,
-      "dshield_targets": 47587,
+      "dshield_sources": 2142,
+      "dshield_reports": 2482006,
+      "dshield_targets": 47585,
       "ransomware_victims": 173,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -5326,7 +5334,7 @@
       "dshield_sources": 464,
       "dshield_reports": 315760,
       "dshield_targets": 5707,
-      "ransomware_victims": 91,
+      "ransomware_victims": 92,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -5358,7 +5366,7 @@
       "dshield_sources": 310,
       "dshield_reports": 59173,
       "dshield_targets": 5228,
-      "ransomware_victims": 198,
+      "ransomware_victims": 201,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -5371,10 +5379,10 @@
       "label": "Italy",
       "region": "Europe",
       "subregion": "Southern Europe",
-      "dshield_sources": 930,
-      "dshield_reports": 1677554,
-      "dshield_targets": 15328,
-      "ransomware_victims": 795,
+      "dshield_sources": 929,
+      "dshield_reports": 1637180,
+      "dshield_targets": 15327,
+      "ransomware_victims": 803,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -5406,7 +5414,7 @@
       "dshield_sources": 2733,
       "dshield_reports": 4589174,
       "dshield_targets": 194112,
-      "ransomware_victims": 383,
+      "ransomware_victims": 387,
       "feodo_c2": 1,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -5438,7 +5446,7 @@
       "dshield_sources": 102,
       "dshield_reports": 5860,
       "dshield_targets": 1344,
-      "ransomware_victims": 25,
+      "ransomware_victims": 27,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -5518,7 +5526,7 @@
       "dshield_sources": 3066,
       "dshield_reports": 3263554,
       "dshield_targets": 139529,
-      "ransomware_victims": 176,
+      "ransomware_victims": 177,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -5534,7 +5542,7 @@
       "dshield_sources": 67,
       "dshield_reports": 13900,
       "dshield_targets": 1263,
-      "ransomware_victims": 24,
+      "ransomware_victims": 26,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -5902,7 +5910,7 @@
       "dshield_sources": 1574,
       "dshield_reports": 588720,
       "dshield_targets": 22593,
-      "ransomware_victims": 374,
+      "ransomware_victims": 380,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -6014,7 +6022,7 @@
       "dshield_sources": 231,
       "dshield_reports": 118517,
       "dshield_targets": 4391,
-      "ransomware_victims": 36,
+      "ransomware_victims": 37,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -6030,7 +6038,7 @@
       "dshield_sources": 40,
       "dshield_reports": 11191,
       "dshield_targets": 1182,
-      "ransomware_victims": 3,
+      "ransomware_victims": 4,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -6107,10 +6115,10 @@
       "label": "Netherlands",
       "region": "Europe",
       "subregion": "Western Europe",
-      "dshield_sources": 4611,
-      "dshield_reports": 37992829,
-      "dshield_targets": 223939,
-      "ransomware_victims": 212,
+      "dshield_sources": 4607,
+      "dshield_reports": 36994366,
+      "dshield_targets": 223864,
+      "ransomware_victims": 215,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -6142,7 +6150,7 @@
       "dshield_sources": 237,
       "dshield_reports": 169753,
       "dshield_targets": 1763,
-      "ransomware_victims": 68,
+      "ransomware_victims": 70,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -6299,9 +6307,9 @@
       "label": "Pakistan",
       "region": "Asia",
       "subregion": "Southern Asia",
-      "dshield_sources": 6109,
-      "dshield_reports": 5911941,
-      "dshield_targets": 117154,
+      "dshield_sources": 6107,
+      "dshield_reports": 5387258,
+      "dshield_targets": 117073,
       "ransomware_victims": 49,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -6413,8 +6421,8 @@
       "subregion": "South-eastern Asia",
       "dshield_sources": 788,
       "dshield_reports": 1232881,
-      "dshield_targets": 19443,
-      "ransomware_victims": 117,
+      "dshield_targets": 19426,
+      "ransomware_victims": 120,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -6446,7 +6454,7 @@
       "dshield_sources": 792,
       "dshield_reports": 806902,
       "dshield_targets": 8674,
-      "ransomware_victims": 148,
+      "ransomware_victims": 150,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -6462,7 +6470,7 @@
       "dshield_sources": 774,
       "dshield_reports": 1425735,
       "dshield_targets": 140785,
-      "ransomware_victims": 102,
+      "ransomware_victims": 103,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -6508,9 +6516,9 @@
       "region": "Europe",
       "subregion": "Eastern Europe",
       "dshield_sources": 502,
-      "dshield_reports": 6096475,
-      "dshield_targets": 15875,
-      "ransomware_victims": 78,
+      "dshield_reports": 5273070,
+      "dshield_targets": 15850,
+      "ransomware_victims": 79,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -6523,10 +6531,10 @@
       "label": "Russia",
       "region": "Europe",
       "subregion": "Eastern Europe",
-      "dshield_sources": 8851,
-      "dshield_reports": 8196676,
-      "dshield_targets": 116302,
-      "ransomware_victims": 87,
+      "dshield_sources": 8844,
+      "dshield_reports": 7215983,
+      "dshield_targets": 116245,
+      "ransomware_victims": 89,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -6734,7 +6742,7 @@
       "dshield_sources": 215,
       "dshield_reports": 12645,
       "dshield_targets": 2197,
-      "ransomware_victims": 97,
+      "ransomware_victims": 100,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -6811,10 +6819,10 @@
       "label": "Singapore",
       "region": "Asia",
       "subregion": "South-eastern Asia",
-      "dshield_sources": 2480,
-      "dshield_reports": 11889939,
-      "dshield_targets": 209476,
-      "ransomware_victims": 216,
+      "dshield_sources": 2479,
+      "dshield_reports": 10556739,
+      "dshield_targets": 209475,
+      "ransomware_victims": 220,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -6891,9 +6899,9 @@
       "label": "Somalia",
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
-      "dshield_sources": 8,
-      "dshield_reports": 247274,
-      "dshield_targets": 23,
+      "dshield_sources": 7,
+      "dshield_reports": 185930,
+      "dshield_targets": 22,
       "ransomware_victims": 1,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -6910,7 +6918,7 @@
       "dshield_sources": 877,
       "dshield_reports": 394076,
       "dshield_targets": 11453,
-      "ransomware_victims": 149,
+      "ransomware_victims": 151,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -6958,7 +6966,7 @@
       "dshield_sources": 1099,
       "dshield_reports": 618679,
       "dshield_targets": 13839,
-      "ransomware_victims": 566,
+      "ransomware_victims": 575,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -7038,7 +7046,7 @@
       "dshield_sources": 1423,
       "dshield_reports": 2198905,
       "dshield_targets": 30089,
-      "ransomware_victims": 187,
+      "ransomware_victims": 188,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -7052,9 +7060,9 @@
       "region": "Europe",
       "subregion": "Western Europe",
       "dshield_sources": 1586,
-      "dshield_reports": 7474179,
-      "dshield_targets": 47530,
-      "ransomware_victims": 306,
+      "dshield_reports": 7343622,
+      "dshield_targets": 47528,
+      "ransomware_victims": 318,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -7086,7 +7094,7 @@
       "dshield_sources": 2118,
       "dshield_reports": 1014770,
       "dshield_targets": 39718,
-      "ransomware_victims": 251,
+      "ransomware_victims": 255,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -7118,7 +7126,7 @@
       "dshield_sources": 76,
       "dshield_reports": 37172,
       "dshield_targets": 1039,
-      "ransomware_victims": 14,
+      "ransomware_victims": 15,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -7134,7 +7142,7 @@
       "dshield_sources": 1566,
       "dshield_reports": 721676,
       "dshield_targets": 38691,
-      "ransomware_victims": 252,
+      "ransomware_victims": 253,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -7294,7 +7302,7 @@
       "dshield_sources": 1264,
       "dshield_reports": 1313988,
       "dshield_targets": 26441,
-      "ransomware_victims": 205,
+      "ransomware_victims": 209,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -7342,7 +7350,7 @@
       "dshield_sources": 571,
       "dshield_reports": 3163804,
       "dshield_targets": 121055,
-      "ransomware_victims": 221,
+      "ransomware_victims": 232,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -7355,10 +7363,10 @@
       "label": "United Kingdom",
       "region": "Europe",
       "subregion": "Northern Europe",
-      "dshield_sources": 5936,
-      "dshield_reports": 30679841,
-      "dshield_targets": 1040708,
-      "ransomware_victims": 1331,
+      "dshield_sources": 5935,
+      "dshield_reports": 30640165,
+      "dshield_targets": 1040676,
+      "ransomware_victims": 1360,
       "feodo_c2": 1,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -7387,10 +7395,10 @@
       "label": "United States",
       "region": "Americas",
       "subregion": "Northern America",
-      "dshield_sources": 48581,
-      "dshield_reports": 221493841,
-      "dshield_targets": 4953237,
-      "ransomware_victims": 12038,
+      "dshield_sources": 48577,
+      "dshield_reports": 209654953,
+      "dshield_targets": 4952683,
+      "ransomware_victims": 12246,
       "feodo_c2": 3,
       "feodo_c2_online": 1,
       "abusech_ips": null
@@ -7406,7 +7414,7 @@
       "dshield_sources": 49,
       "dshield_reports": 10560,
       "dshield_targets": 376,
-      "ransomware_victims": 23,
+      "ransomware_victims": 24,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -7468,9 +7476,9 @@
       "region": "Asia",
       "subregion": "South-eastern Asia",
       "dshield_sources": 1651,
-      "dshield_reports": 2728341,
-      "dshield_targets": 46579,
-      "ransomware_victims": 96,
+      "dshield_reports": 2036889,
+      "dshield_targets": 46577,
+      "ransomware_victims": 97,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -7563,9 +7571,9 @@
       "label": "Unknown code",
       "region": "",
       "subregion": "",
-      "dshield_sources": 3,
-      "dshield_reports": 496007,
-      "dshield_targets": 7,
+      "dshield_sources": 4,
+      "dshield_reports": 1585426,
+      "dshield_targets": 11,
       "ransomware_victims": 0,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -7598,7 +7606,7 @@
       "dshield_sources": 36,
       "dshield_reports": 19078,
       "dshield_targets": 802,
-      "ransomware_victims": 7,
+      "ransomware_victims": 8,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null

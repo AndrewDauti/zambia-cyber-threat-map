@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "Zambia Cyber Threat Map",
-  "generated_at": "2026-12-21T15:27:14+00:00",
+  "generated_at": "2026-12-22T21:02:18+00:00",
   "sources": {
     "kev": {
       "id": "kev",
@@ -14,15 +14,15 @@
       "error": null,
       "reason": null,
       "stale_reason": null,
-      "retrieved_at": "2026-12-21T15:27:08+00:00",
+      "retrieved_at": "2026-12-22T21:02:13+00:00",
       "last_attempt_at": null,
       "data": {
-        "total": 1861,
-        "as_of": "2026-12-21",
+        "total": 1863,
+        "as_of": "2026-12-22",
         "ransomware_by_flag": [
           {
             "flag": "Unknown",
-            "count": 1495
+            "count": 1497
           },
           {
             "flag": "Known",
@@ -30,10 +30,10 @@
           }
         ],
         "ransomware_known": 366,
-        "ransomware_other": 1495,
-        "ransomware_pct": 19.7,
-        "added_last_30_days": 71,
-        "added_last_90_days": 144,
+        "ransomware_other": 1497,
+        "ransomware_pct": 19.6,
+        "added_last_30_days": 73,
+        "added_last_90_days": 142,
         "by_month": [
           {
             "month": "2021-11",
@@ -281,7 +281,7 @@
           },
           {
             "month": "2026-12",
-            "count": 51
+            "count": 53
           }
         ],
         "top_vendors": [
@@ -297,7 +297,7 @@
           },
           {
             "name": "Apple",
-            "count": 98,
+            "count": 99,
             "ransomware_known": 0
           },
           {
@@ -702,6 +702,24 @@
         },
         "recent": [
           {
+            "cve": "CVE-2026-145459",
+            "vendor": "Apple",
+            "product": "iOS and iPadOS",
+            "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
+            "date_added": "2026-12-22",
+            "ransomware": "Unknown",
+            "description": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution."
+          },
+          {
+            "cve": "CVE-2026-138442",
+            "vendor": "ServiceNow",
+            "product": "ServiceNow AI Platform",
+            "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+            "date_added": "2026-12-22",
+            "ransomware": "Unknown",
+            "description": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance."
+          },
+          {
             "cve": "CVE-2026-155117",
             "vendor": "Mitel",
             "product": "MiCollab",
@@ -744,7 +762,7 @@
             "name": "Acronis Backup Improper Authorization Vulnerability",
             "date_added": "2026-12-18",
             "ransomware": "Unknown",
-            "description": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation."
+            "description": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation."
           },
           {
             "cve": "CVE-2026-146888",
@@ -754,30 +772,12 @@
             "date_added": "2026-12-18",
             "ransomware": "Unknown",
             "description": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input."
-          },
-          {
-            "cve": "CVE-2026-146879",
-            "vendor": "Mitel",
-            "product": "MiCollab",
-            "name": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
-            "date_added": "2026-12-18",
-            "ransomware": "Unknown",
-            "description": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata."
-          },
-          {
-            "cve": "CVE-2026-146868",
-            "vendor": "Mitel",
-            "product": "MiCollab and MiVoice",
-            "name": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
-            "date_added": "2026-12-18",
-            "ransomware": "Unknown",
-            "description": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modification of system configuration and application data, and disruption of services."
           }
         ],
-        "catalog_version": "2026.12.18",
-        "date_released": "2026-12-18T19:46:51.5617Z",
+        "catalog_version": "2026.12.22",
+        "date_released": "2026-12-22T17:44:22.387Z",
         "title": "CISA Catalog of Known Exploited Vulnerabilities",
-        "count_reported": 1861
+        "count_reported": 1863
       }
     },
     "dshield": {
@@ -791,1284 +791,1270 @@
       "error": null,
       "reason": null,
       "stale_reason": null,
-      "retrieved_at": "2026-12-21T15:27:08+00:00",
+      "retrieved_at": "2026-12-22T21:02:13+00:00",
       "last_attempt_at": null,
       "data": {
         "endpoint": "https://isc.sans.edu/api/country/?json",
         "countries": [
           {
             "iso2": "US",
-            "sources": 48577,
-            "reports": 209654953,
-            "targets": 4952683,
-            "persistence": 279.1655
+            "sources": 46631,
+            "reports": 242867055,
+            "targets": 4765916,
+            "persistence": 283.4586
           },
           {
             "iso2": "CN",
-            "sources": 29367,
-            "reports": 12347657,
-            "targets": 717255,
-            "persistence": 312.0419
-          },
-          {
-            "iso2": "RU",
-            "sources": 8844,
-            "reports": 7215983,
-            "targets": 116245,
-            "persistence": 178.731
+            "sources": 28524,
+            "reports": 14099746,
+            "targets": 707090,
+            "persistence": 316.318
           },
           {
             "iso2": "CA",
-            "sources": 6626,
-            "reports": 41117242,
-            "targets": 83882,
-            "persistence": 178.6075
+            "sources": 8537,
+            "reports": 44293649,
+            "targets": 96396,
+            "persistence": 142.5454
           },
           {
-            "iso2": "PK",
-            "sources": 6107,
-            "reports": 5387258,
-            "targets": 117073,
-            "persistence": 169.2602
-          },
-          {
-            "iso2": "BR",
-            "sources": 6050,
-            "reports": 5315772,
-            "targets": 99283,
-            "persistence": 124.64
+            "iso2": "RU",
+            "sources": 8446,
+            "reports": 11860976,
+            "targets": 114203,
+            "persistence": 182.2813
           },
           {
             "iso2": "GB",
-            "sources": 5935,
-            "reports": 30640165,
-            "targets": 1040676,
-            "persistence": 442.2532
+            "sources": 5953,
+            "reports": 32481509,
+            "targets": 1046887,
+            "persistence": 445.6694
+          },
+          {
+            "iso2": "BR",
+            "sources": 5894,
+            "reports": 5765399,
+            "targets": 100551,
+            "persistence": 123.8419
+          },
+          {
+            "iso2": "PK",
+            "sources": 5723,
+            "reports": 7092575,
+            "targets": 116611,
+            "persistence": 174.516
           },
           {
             "iso2": "DE",
-            "sources": 5260,
-            "reports": 22682801,
-            "targets": 442432,
-            "persistence": 229.5253
+            "sources": 5383,
+            "reports": 24387607,
+            "targets": 450683,
+            "persistence": 224.3754
           },
           {
             "iso2": "UA",
-            "sources": 5157,
-            "reports": 1051462,
-            "targets": 76533,
-            "persistence": 112.8646
+            "sources": 4666,
+            "reports": 1100029,
+            "targets": 72225,
+            "persistence": 119.3478
           },
           {
             "iso2": "NL",
-            "sources": 4607,
-            "reports": 36994366,
-            "targets": 223864,
-            "persistence": 246.8628
+            "sources": 4486,
+            "reports": 39560215,
+            "targets": 228633,
+            "persistence": 249.4342
           },
           {
             "iso2": "IN",
-            "sources": 4377,
-            "reports": 3069063,
-            "targets": 98695,
-            "persistence": 222.2737
-          },
-          {
-            "iso2": "AR",
-            "sources": 3918,
-            "reports": 393662,
-            "targets": 46375,
-            "persistence": 117.5064
+            "sources": 4203,
+            "reports": 3336451,
+            "targets": 99517,
+            "persistence": 222.2424
           },
           {
             "iso2": "FR",
-            "sources": 3655,
-            "reports": 45479872,
-            "targets": 195056,
-            "persistence": 214.0985
+            "sources": 3569,
+            "reports": 46099430,
+            "targets": 198952,
+            "persistence": 217.4971
+          },
+          {
+            "iso2": "AR",
+            "sources": 3507,
+            "reports": 657464,
+            "targets": 41978,
+            "persistence": 120.7605
           },
           {
             "iso2": "KR",
-            "sources": 3066,
-            "reports": 3263554,
-            "targets": 139529,
-            "persistence": 244.0532
-          },
-          {
-            "iso2": "JP",
-            "sources": 2733,
-            "reports": 4589174,
-            "targets": 194112,
-            "persistence": 178.5569
+            "sources": 3007,
+            "reports": 3639404,
+            "targets": 138882,
+            "persistence": 240.5185
           },
           {
             "iso2": "SG",
-            "sources": 2479,
-            "reports": 10556739,
-            "targets": 209475,
-            "persistence": 214.2804
+            "sources": 2585,
+            "reports": 12391340,
+            "targets": 210276,
+            "persistence": 193.7335
+          },
+          {
+            "iso2": "JP",
+            "sources": 2519,
+            "reports": 4561525,
+            "targets": 195089,
+            "persistence": 185.4561
           },
           {
             "iso2": "HK",
-            "sources": 2230,
-            "reports": 7074952,
-            "targets": 177224,
-            "persistence": 271.7022
+            "sources": 2141,
+            "reports": 7427595,
+            "targets": 180524,
+            "persistence": 274.8206
           },
           {
             "iso2": "ID",
-            "sources": 2142,
-            "reports": 2482006,
-            "targets": 47585,
-            "persistence": 216.0584
-          },
-          {
-            "iso2": "TW",
-            "sources": 2118,
-            "reports": 1014770,
-            "targets": 39718,
-            "persistence": 173.3541
+            "sources": 2053,
+            "reports": 2706983,
+            "targets": 46377,
+            "persistence": 213.8227
           },
           {
             "iso2": "UZ",
-            "sources": 2036,
-            "reports": 181938,
-            "targets": 31458,
-            "persistence": 174.2539
+            "sources": 1875,
+            "reports": 168592,
+            "targets": 29196,
+            "persistence": 183.5275
+          },
+          {
+            "iso2": "TW",
+            "sources": 1847,
+            "reports": 1083569,
+            "targets": 38600,
+            "persistence": 187.8165
           },
           {
             "iso2": "VN",
-            "sources": 1651,
-            "reports": 2036889,
-            "targets": 46577,
-            "persistence": 262.2205
+            "sources": 1582,
+            "reports": 3782122,
+            "targets": 46811,
+            "persistence": 267.7453
           },
           {
             "iso2": "CH",
-            "sources": 1586,
-            "reports": 7343622,
-            "targets": 47528,
-            "persistence": 277.1936
+            "sources": 1578,
+            "reports": 7939948,
+            "targets": 48417,
+            "persistence": 275.7928
           },
           {
             "iso2": "MX",
-            "sources": 1574,
-            "reports": 588720,
-            "targets": 22593,
-            "persistence": 130.7414
-          },
-          {
-            "iso2": "TH",
-            "sources": 1566,
-            "reports": 721676,
-            "targets": 38691,
-            "persistence": 133.0198
+            "sources": 1460,
+            "reports": 657475,
+            "targets": 21557,
+            "persistence": 132.5096
           },
           {
             "iso2": "SE",
-            "sources": 1423,
-            "reports": 2198905,
-            "targets": 30089,
-            "persistence": 230.9529
+            "sources": 1395,
+            "reports": 2642186,
+            "targets": 29988,
+            "persistence": 230.8903
+          },
+          {
+            "iso2": "TH",
+            "sources": 1277,
+            "reports": 958014,
+            "targets": 38714,
+            "persistence": 159.4002
           },
           {
             "iso2": "MY",
-            "sources": 1270,
-            "reports": 771875,
-            "targets": 146619,
-            "persistence": 275.6213
+            "sources": 1234,
+            "reports": 1007285,
+            "targets": 145267,
+            "persistence": 284.718
           },
           {
             "iso2": "TR",
-            "sources": 1264,
-            "reports": 1313988,
-            "targets": 26441,
-            "persistence": 200.4842
-          },
-          {
-            "iso2": "BD",
-            "sources": 1134,
-            "reports": 300155,
-            "targets": 16404,
-            "persistence": 148.6931
-          },
-          {
-            "iso2": "ES",
-            "sources": 1099,
-            "reports": 618679,
-            "targets": 13839,
-            "persistence": 176.9172
+            "sources": 1234,
+            "reports": 1316160,
+            "targets": 26244,
+            "persistence": 199.4951
           },
           {
             "iso2": "AU",
-            "sources": 1095,
-            "reports": 1612055,
-            "targets": 16257,
-            "persistence": 160.1352
+            "sources": 1137,
+            "reports": 1772967,
+            "targets": 18019,
+            "persistence": 154.1064
           },
           {
-            "iso2": "BG",
-            "sources": 1035,
-            "reports": 65330528,
-            "targets": 85408,
-            "persistence": 127.9159
+            "iso2": "ES",
+            "sources": 1103,
+            "reports": 956054,
+            "targets": 13920,
+            "persistence": 167.1133
           },
           {
             "iso2": "BE",
-            "sources": 1009,
-            "reports": 4370652,
-            "targets": 153102,
-            "persistence": 209.4301
+            "sources": 1101,
+            "reports": 6159978,
+            "targets": 188861,
+            "persistence": 193.0554
           },
           {
-            "iso2": "CO",
-            "sources": 1006,
-            "reports": 177068,
-            "targets": 16692,
-            "persistence": 157.6899
-          },
-          {
-            "iso2": "GR",
-            "sources": 935,
-            "reports": 694868,
-            "targets": 5665,
-            "persistence": 208.3497
-          },
-          {
-            "iso2": "IT",
-            "sources": 929,
-            "reports": 1637180,
-            "targets": 15327,
-            "persistence": 217.7255
-          },
-          {
-            "iso2": "IR",
-            "sources": 878,
-            "reports": 1599311,
-            "targets": 21724,
-            "persistence": 86.0194
-          },
-          {
-            "iso2": "ZA",
-            "sources": 877,
-            "reports": 394076,
-            "targets": 11453,
-            "persistence": 168.6408
-          },
-          {
-            "iso2": "CL",
-            "sources": 846,
-            "reports": 229569,
-            "targets": 10553,
-            "persistence": 142.5307
+            "iso2": "BG",
+            "sources": 1043,
+            "reports": 64545965,
+            "targets": 87733,
+            "persistence": 125.5714
           },
           {
             "iso2": "PL",
-            "sources": 792,
-            "reports": 806902,
-            "targets": 8674,
-            "persistence": 130.8687
+            "sources": 1039,
+            "reports": 1010471,
+            "targets": 9279,
+            "persistence": 99.4899
           },
           {
-            "iso2": "PH",
-            "sources": 788,
-            "reports": 1232881,
-            "targets": 19426,
-            "persistence": 255.3591
+            "iso2": "BD",
+            "sources": 1030,
+            "reports": 303143,
+            "targets": 15693,
+            "persistence": 158.4214
+          },
+          {
+            "iso2": "IR",
+            "sources": 1017,
+            "reports": 1972568,
+            "targets": 21628,
+            "persistence": 69.6283
+          },
+          {
+            "iso2": "GR",
+            "sources": 934,
+            "reports": 751346,
+            "targets": 5728,
+            "persistence": 208.0749
+          },
+          {
+            "iso2": "IT",
+            "sources": 927,
+            "reports": 1862239,
+            "targets": 15654,
+            "persistence": 212.5631
+          },
+          {
+            "iso2": "CO",
+            "sources": 910,
+            "reports": 175591,
+            "targets": 15597,
+            "persistence": 160.4396
+          },
+          {
+            "iso2": "ZA",
+            "sources": 837,
+            "reports": 448108,
+            "targets": 10998,
+            "persistence": 165.9773
+          },
+          {
+            "iso2": "CL",
+            "sources": 802,
+            "reports": 221173,
+            "targets": 9802,
+            "persistence": 140.909
           },
           {
             "iso2": "PT",
-            "sources": 774,
-            "reports": 1425735,
-            "targets": 140785,
-            "persistence": 421.8127
+            "sources": 792,
+            "reports": 1577438,
+            "targets": 144530,
+            "persistence": 414.5379
           },
           {
-            "iso2": "VE",
-            "sources": 677,
-            "reports": 84517,
-            "targets": 7287,
-            "persistence": 168.7223
+            "iso2": "PH",
+            "sources": 717,
+            "reports": 1336336,
+            "targets": 19202,
+            "persistence": 266.8647
           },
           {
             "iso2": "GT",
-            "sources": 651,
-            "reports": 31756,
-            "targets": 2572,
-            "persistence": 127.6267
+            "sources": 617,
+            "reports": 37779,
+            "targets": 2591,
+            "persistence": 135.3323
+          },
+          {
+            "iso2": "VE",
+            "sources": 610,
+            "reports": 90557,
+            "targets": 6905,
+            "persistence": 179.3426
           },
           {
             "iso2": "AE",
-            "sources": 571,
-            "reports": 3163804,
-            "targets": 121055,
-            "persistence": 150.2207
+            "sources": 584,
+            "reports": 3473540,
+            "targets": 121912,
+            "persistence": 152.4966
           },
           {
             "iso2": "FI",
-            "sources": 558,
-            "reports": 593144,
-            "targets": 7547,
-            "persistence": 195.4014
-          },
-          {
-            "iso2": "EG",
-            "sources": 532,
-            "reports": 132735,
-            "targets": 12357,
-            "persistence": 339.5677
+            "sources": 565,
+            "reports": 1087142,
+            "targets": 8443,
+            "persistence": 175.3558
           },
           {
             "iso2": "RO",
-            "sources": 502,
-            "reports": 5273070,
-            "targets": 15850,
-            "persistence": 195.3944
+            "sources": 520,
+            "reports": 7024204,
+            "targets": 16355,
+            "persistence": 180.1654
+          },
+          {
+            "iso2": "EG",
+            "sources": 507,
+            "reports": 138274,
+            "targets": 12008,
+            "persistence": 352.1026
           },
           {
             "iso2": "LT",
-            "sources": 498,
-            "reports": 2042635,
-            "targets": 90831,
-            "persistence": 111.5522
-          },
-          {
-            "iso2": "KE",
-            "sources": 488,
-            "reports": 84524,
-            "targets": 7875,
-            "persistence": 202.0738
+            "sources": 492,
+            "reports": 2131791,
+            "targets": 93218,
+            "persistence": 110.9167
           },
           {
             "iso2": "KZ",
-            "sources": 487,
-            "reports": 2475145,
-            "targets": 12445,
-            "persistence": 244.3696
+            "sources": 475,
+            "reports": 3278583,
+            "targets": 13332,
+            "persistence": 235.5621
+          },
+          {
+            "iso2": "KE",
+            "sources": 451,
+            "reports": 81942,
+            "targets": 7529,
+            "persistence": 211.2705
           },
           {
             "iso2": "IE",
-            "sources": 464,
-            "reports": 315760,
-            "targets": 5707,
-            "persistence": 220.2069
+            "sources": 436,
+            "reports": 334085,
+            "targets": 5346,
+            "persistence": 237.4817
           },
           {
             "iso2": "MM",
-            "sources": 454,
-            "reports": 295251,
-            "targets": 4145,
-            "persistence": 101.9802
-          },
-          {
-            "iso2": "EC",
-            "sources": 396,
-            "reports": 58837,
-            "targets": 4205,
-            "persistence": 160.1894
-          },
-          {
-            "iso2": "CZ",
-            "sources": 379,
-            "reports": 445633,
-            "targets": 3132,
-            "persistence": 155.6491
-          },
-          {
-            "iso2": "NG",
-            "sources": 345,
-            "reports": 977776,
-            "targets": 19116,
-            "persistence": 220.5217
-          },
-          {
-            "iso2": "AT",
-            "sources": 331,
-            "reports": 256108,
-            "targets": 3002,
-            "persistence": 234.9366
-          },
-          {
-            "iso2": "GE",
-            "sources": 319,
-            "reports": 90896,
-            "targets": 5342,
-            "persistence": 217.7116
-          },
-          {
-            "iso2": "TN",
-            "sources": 311,
-            "reports": 82248,
-            "targets": 4000,
-            "persistence": 290.1672
+            "sources": 389,
+            "reports": 279199,
+            "targets": 4080,
+            "persistence": 111.581
           },
           {
             "iso2": "IL",
-            "sources": 310,
-            "reports": 59173,
-            "targets": 5228,
-            "persistence": 203.9516
+            "sources": 386,
+            "reports": 98170,
+            "targets": 9686,
+            "persistence": 164.9845
           },
           {
-            "iso2": "DK",
-            "sources": 301,
-            "reports": 8108397,
-            "targets": 2750,
-            "persistence": 231.2425
+            "iso2": "CZ",
+            "sources": 370,
+            "reports": 655686,
+            "targets": 3274,
+            "persistence": 160.8027
+          },
+          {
+            "iso2": "EC",
+            "sources": 362,
+            "reports": 58174,
+            "targets": 3998,
+            "persistence": 166.5635
           },
           {
             "iso2": "HU",
-            "sources": 299,
-            "reports": 116206,
-            "targets": 1859,
-            "persistence": 127.3579
+            "sources": 350,
+            "reports": 238323,
+            "targets": 1977,
+            "persistence": 111.7743
           },
           {
-            "iso2": "IQ",
-            "sources": 293,
-            "reports": 144503,
-            "targets": 7557,
-            "persistence": 183.43
+            "iso2": "AT",
+            "sources": 317,
+            "reports": 304651,
+            "targets": 3386,
+            "persistence": 239.6909
+          },
+          {
+            "iso2": "NG",
+            "sources": 308,
+            "reports": 985693,
+            "targets": 19244,
+            "persistence": 247.0844
+          },
+          {
+            "iso2": "TN",
+            "sources": 305,
+            "reports": 80958,
+            "targets": 3805,
+            "persistence": 276.941
+          },
+          {
+            "iso2": "GE",
+            "sources": 298,
+            "reports": 96513,
+            "targets": 5091,
+            "persistence": 225.3893
+          },
+          {
+            "iso2": "DK",
+            "sources": 294,
+            "reports": 8304045,
+            "targets": 2741,
+            "persistence": 233.5918
           },
           {
             "iso2": "NO",
-            "sources": 287,
-            "reports": 534641,
-            "targets": 3099,
-            "persistence": 250.1498
+            "sources": 290,
+            "reports": 592600,
+            "targets": 3075,
+            "persistence": 242.9655
+          },
+          {
+            "iso2": "IQ",
+            "sources": 274,
+            "reports": 145299,
+            "targets": 7493,
+            "persistence": 197.2555
           },
           {
             "iso2": "DO",
-            "sources": 272,
-            "reports": 51730,
-            "targets": 2671,
-            "persistence": 142.4596
+            "sources": 255,
+            "reports": 48426,
+            "targets": 2539,
+            "persistence": 148.5843
           },
           {
             "iso2": "AZ",
-            "sources": 266,
-            "reports": 1037040,
-            "targets": 3150,
-            "persistence": 190.8233
+            "sources": 251,
+            "reports": 1902375,
+            "targets": 4569,
+            "persistence": 195.9562
           },
           {
             "iso2": "NZ",
-            "sources": 237,
-            "reports": 169753,
-            "targets": 1763,
-            "persistence": 211.3586
-          },
-          {
-            "iso2": "PE",
-            "sources": 232,
-            "reports": 107918,
-            "targets": 4329,
-            "persistence": 199.625
+            "sources": 241,
+            "reports": 207078,
+            "targets": 1822,
+            "persistence": 202.8008
           },
           {
             "iso2": "MA",
-            "sources": 231,
-            "reports": 118517,
-            "targets": 4391,
-            "persistence": 111.4675
-          },
-          {
-            "iso2": "MD",
-            "sources": 223,
-            "reports": 124371,
-            "targets": 4263,
-            "persistence": 198.2332
-          },
-          {
-            "iso2": "ET",
-            "sources": 216,
-            "reports": 82453,
-            "targets": 6356,
-            "persistence": 266.2546
+            "sources": 236,
+            "reports": 120468,
+            "targets": 4501,
+            "persistence": 111.0
           },
           {
             "iso2": "SA",
-            "sources": 215,
-            "reports": 12645,
-            "targets": 2197,
-            "persistence": 151.5953
+            "sources": 222,
+            "reports": 18892,
+            "targets": 2212,
+            "persistence": 149.1081
           },
           {
-            "iso2": "NP",
-            "sources": 213,
-            "reports": 26977,
-            "targets": 2422,
-            "persistence": 182.385
+            "iso2": "PE",
+            "sources": 219,
+            "reports": 108565,
+            "targets": 4212,
+            "persistence": 193.1918
+          },
+          {
+            "iso2": "MD",
+            "sources": 216,
+            "reports": 128090,
+            "targets": 4518,
+            "persistence": 200.3056
           },
           {
             "iso2": "SC",
-            "sources": 213,
-            "reports": 2583333,
-            "targets": 20682,
-            "persistence": 110.2254
+            "sources": 207,
+            "reports": 3055155,
+            "targets": 21654,
+            "persistence": 106.4203
+          },
+          {
+            "iso2": "ET",
+            "sources": 202,
+            "reports": 88213,
+            "targets": 6481,
+            "persistence": 272.5248
           },
           {
             "iso2": "DZ",
-            "sources": 199,
-            "reports": 32457,
-            "targets": 1625,
-            "persistence": 185.3518
+            "sources": 201,
+            "reports": 37763,
+            "targets": 1628,
+            "persistence": 181.3781
           },
           {
-            "iso2": "AM",
-            "sources": 190,
-            "reports": 119291,
-            "targets": 3360,
-            "persistence": 260.6526
+            "iso2": "NP",
+            "sources": 196,
+            "reports": 27056,
+            "targets": 2395,
+            "persistence": 199.2908
           },
           {
             "iso2": "BO",
-            "sources": 189,
-            "reports": 177003,
-            "targets": 4622,
-            "persistence": 313.2487
+            "sources": 183,
+            "reports": 182014,
+            "targets": 4681,
+            "persistence": 323.7213
           },
           {
             "iso2": "PY",
-            "sources": 188,
-            "reports": 10111,
-            "targets": 1667,
-            "persistence": 157.8936
+            "sources": 180,
+            "reports": 27234,
+            "targets": 1676,
+            "persistence": 153.3222
+          },
+          {
+            "iso2": "AM",
+            "sources": 176,
+            "reports": 117858,
+            "targets": 3277,
+            "persistence": 271.7727
           },
           {
             "iso2": "RS",
-            "sources": 172,
-            "reports": 30067,
-            "targets": 1620,
-            "persistence": 180.6744
+            "sources": 165,
+            "reports": 30973,
+            "targets": 1582,
+            "persistence": 186.3333
+          },
+          {
+            "iso2": "SI",
+            "sources": 160,
+            "reports": 448769,
+            "targets": 7168,
+            "persistence": 121.4563
           },
           {
             "iso2": "LV",
-            "sources": 166,
-            "reports": 79426,
-            "targets": 2460,
-            "persistence": 191.9398
-          },
-          {
-            "iso2": "MN",
-            "sources": 158,
-            "reports": 68586,
-            "targets": 3634,
-            "persistence": 661.7405
+            "sources": 153,
+            "reports": 79993,
+            "targets": 2440,
+            "persistence": 197.5033
           },
           {
             "iso2": "PR",
             "sources": 152,
-            "reports": 14250,
-            "targets": 1300,
-            "persistence": 168.3355
+            "reports": 20596,
+            "targets": 1278,
+            "persistence": 170.6316
           },
           {
-            "iso2": "SI",
+            "iso2": "MN",
             "sources": 151,
-            "reports": 339239,
-            "targets": 5610,
-            "persistence": 132.0662
+            "reports": 69872,
+            "targets": 3599,
+            "persistence": 687.3113
           },
           {
             "iso2": "BY",
-            "sources": 143,
-            "reports": 8227,
-            "targets": 608,
-            "persistence": 141.8462
+            "sources": 144,
+            "reports": 12749,
+            "targets": 574,
+            "persistence": 128.5556
           },
           {
             "iso2": "KH",
-            "sources": 143,
-            "reports": 52668,
-            "targets": 2241,
-            "persistence": 173.8671
+            "sources": 136,
+            "reports": 55521,
+            "targets": 2234,
+            "persistence": 185.5515
           },
           {
             "iso2": "SK",
-            "sources": 134,
-            "reports": 151251,
-            "targets": 1104,
-            "persistence": 163.7164
+            "sources": 136,
+            "reports": 214456,
+            "targets": 978,
+            "persistence": 159.2426
           },
           {
             "iso2": "CR",
-            "sources": 127,
-            "reports": 8844,
-            "targets": 1666,
-            "persistence": 196.9764
-          },
-          {
-            "iso2": "AL",
-            "sources": 118,
-            "reports": 57423,
-            "targets": 2035,
-            "persistence": 168.4492
+            "sources": 114,
+            "reports": 9120,
+            "targets": 1625,
+            "persistence": 214.1579
           },
           {
             "iso2": "PA",
-            "sources": 116,
-            "reports": 1303708,
-            "targets": 6110,
-            "persistence": 281.8621
-          },
-          {
-            "iso2": "IS",
-            "sources": 109,
-            "reports": 468778,
-            "targets": 1227,
-            "persistence": 213.1651
+            "sources": 114,
+            "reports": 1318804,
+            "targets": 6458,
+            "persistence": 284.9035
           },
           {
             "iso2": "CI",
-            "sources": 105,
-            "reports": 7906,
-            "targets": 992,
-            "persistence": 138.8381
+            "sources": 104,
+            "reports": 4708,
+            "targets": 915,
+            "persistence": 139.9327
           },
           {
-            "iso2": "JO",
-            "sources": 102,
-            "reports": 5860,
-            "targets": 1344,
-            "persistence": 270.0392
+            "iso2": "IS",
+            "sources": 104,
+            "reports": 556794,
+            "targets": 1461,
+            "persistence": 220.9231
+          },
+          {
+            "iso2": "AL",
+            "sources": 103,
+            "reports": 55944,
+            "targets": 2038,
+            "persistence": 168.165
           },
           {
             "iso2": "LK",
-            "sources": 100,
-            "reports": 66121,
-            "targets": 3107,
-            "persistence": 320.2
+            "sources": 102,
+            "reports": 67070,
+            "targets": 3196,
+            "persistence": 303.1765
           },
           {
-            "iso2": "LU",
-            "sources": 97,
-            "reports": 367303,
-            "targets": 1995,
-            "persistence": 162.3711
-          },
-          {
-            "iso2": "KG",
-            "sources": 93,
-            "reports": 37786,
-            "targets": 1507,
-            "persistence": 201.9247
+            "iso2": "JO",
+            "sources": 101,
+            "reports": 6389,
+            "targets": 1333,
+            "persistence": 262.7426
           },
           {
             "iso2": "EE",
-            "sources": 87,
-            "reports": 78664,
-            "targets": 929,
-            "persistence": 171.3793
+            "sources": 96,
+            "reports": 129675,
+            "targets": 915,
+            "persistence": 150.4583
           },
           {
             "iso2": "HR",
-            "sources": 86,
-            "reports": 29928,
-            "targets": 566,
-            "persistence": 148.7093
+            "sources": 92,
+            "reports": 34810,
+            "targets": 578,
+            "persistence": 140.7935
           },
           {
-            "iso2": "PS",
-            "sources": 83,
-            "reports": 4596,
-            "targets": 970,
-            "persistence": 375.0482
+            "iso2": "KG",
+            "sources": 89,
+            "reports": 46712,
+            "targets": 1471,
+            "persistence": 203.5618
           },
           {
-            "iso2": "QA",
-            "sources": 80,
-            "reports": 33578,
-            "targets": 511,
-            "persistence": 167.7
-          },
-          {
-            "iso2": "OM",
-            "sources": 77,
-            "reports": 3413,
-            "targets": 665,
-            "persistence": 183.013
-          },
-          {
-            "iso2": "CY",
-            "sources": 76,
-            "reports": 37341,
-            "targets": 921,
-            "persistence": 318.8289
-          },
-          {
-            "iso2": "TJ",
-            "sources": 76,
-            "reports": 9454,
-            "targets": 884,
-            "persistence": 185.4605
+            "iso2": "LU",
+            "sources": 88,
+            "reports": 157740,
+            "targets": 1988,
+            "persistence": 163.9886
           },
           {
             "iso2": "TZ",
-            "sources": 76,
-            "reports": 37172,
-            "targets": 1039,
-            "persistence": 174.5
+            "sources": 80,
+            "reports": 44895,
+            "targets": 1076,
+            "persistence": 163.8125
+          },
+          {
+            "iso2": "OM",
+            "sources": 79,
+            "reports": 4469,
+            "targets": 666,
+            "persistence": 184.1772
+          },
+          {
+            "iso2": "CY",
+            "sources": 78,
+            "reports": 41437,
+            "targets": 799,
+            "persistence": 311.4487
+          },
+          {
+            "iso2": "PS",
+            "sources": 77,
+            "reports": 4440,
+            "targets": 933,
+            "persistence": 400.3506
           },
           {
             "iso2": "TG",
-            "sources": 73,
-            "reports": 4443,
-            "targets": 850,
-            "persistence": 113.6986
-          },
-          {
-            "iso2": "SV",
-            "sources": 69,
-            "reports": 52540,
-            "targets": 1028,
-            "persistence": 115.971
-          },
-          {
-            "iso2": "CG",
-            "sources": 68,
-            "reports": 800,
-            "targets": 221,
-            "persistence": 71.4265
+            "sources": 66,
+            "reports": 4424,
+            "targets": 793,
+            "persistence": 115.1818
           },
           {
             "iso2": "KW",
-            "sources": 67,
-            "reports": 13900,
-            "targets": 1263,
-            "persistence": 319.194
+            "sources": 65,
+            "reports": 13818,
+            "targets": 1209,
+            "persistence": 326.4308
+          },
+          {
+            "iso2": "QA",
+            "sources": 65,
+            "reports": 19468,
+            "targets": 460,
+            "persistence": 171.8308
           },
           {
             "iso2": "CM",
-            "sources": 62,
-            "reports": 30291,
-            "targets": 1059,
-            "persistence": 160.7097
+            "sources": 63,
+            "reports": 32632,
+            "targets": 1272,
+            "persistence": 158.127
           },
           {
-            "iso2": "LA",
-            "sources": 61,
-            "reports": 6744,
-            "targets": 660,
-            "persistence": 269.7541
+            "iso2": "TJ",
+            "sources": 63,
+            "reports": 14876,
+            "targets": 870,
+            "persistence": 224.0
           },
           {
             "iso2": "TT",
-            "sources": 61,
-            "reports": 9066,
-            "targets": 252,
-            "persistence": 130.7541
+            "sources": 59,
+            "reports": 9532,
+            "targets": 257,
+            "persistence": 144.2203
+          },
+          {
+            "iso2": "LA",
+            "sources": 58,
+            "reports": 9111,
+            "targets": 649,
+            "persistence": 281.5345
           },
           {
             "iso2": "GH",
-            "sources": 59,
-            "reports": 62548,
-            "targets": 1375,
-            "persistence": 173.5593
-          },
-          {
-            "iso2": "MO",
-            "sources": 59,
-            "reports": 166683,
-            "targets": 1995,
-            "persistence": 376.1525
-          },
-          {
-            "iso2": "BF",
-            "sources": 58,
-            "reports": 3812,
-            "targets": 740,
-            "persistence": 97.3793
-          },
-          {
-            "iso2": "JM",
-            "sources": 58,
-            "reports": 2575,
-            "targets": 842,
-            "persistence": 183.2241
-          },
-          {
-            "iso2": "HN",
             "sources": 57,
-            "reports": 8089,
-            "targets": 569,
-            "persistence": 166.0526
+            "reports": 94059,
+            "targets": 1382,
+            "persistence": 170.2105
+          },
+          {
+            "iso2": "MU",
+            "sources": 57,
+            "reports": 187958,
+            "targets": 1384,
+            "persistence": 251.1228
           },
           {
             "iso2": "XK",
             "sources": 57,
-            "reports": 4263,
-            "targets": 915,
-            "persistence": 323.2456
+            "reports": 4231,
+            "targets": 898,
+            "persistence": 324.7544
           },
           {
-            "iso2": "MU",
+            "iso2": "MO",
+            "sources": 56,
+            "reports": 168626,
+            "targets": 1904,
+            "persistence": 362.75
+          },
+          {
+            "iso2": "HN",
             "sources": 55,
-            "reports": 187010,
-            "targets": 1352,
-            "persistence": 255.7636
+            "reports": 12841,
+            "targets": 621,
+            "persistence": 170.1455
           },
           {
-            "iso2": "BH",
+            "iso2": "BF",
             "sources": 54,
-            "reports": 1984,
-            "targets": 359,
-            "persistence": 146.0185
+            "reports": 3730,
+            "targets": 710,
+            "persistence": 104.7407
           },
           {
-            "iso2": "MK",
-            "sources": 53,
-            "reports": 26718,
-            "targets": 692,
-            "persistence": 207.8302
+            "iso2": "JM",
+            "sources": 54,
+            "reports": 2559,
+            "targets": 835,
+            "persistence": 199.8148
           },
           {
-            "iso2": "LB",
-            "sources": 49,
-            "reports": 2873,
-            "targets": 699,
-            "persistence": 234.4898
+            "iso2": "SV",
+            "sources": 54,
+            "reports": 56048,
+            "targets": 914,
+            "persistence": 118.463
           },
           {
             "iso2": "UY",
-            "sources": 49,
-            "reports": 10560,
-            "targets": 376,
-            "persistence": 102.5306
+            "sources": 53,
+            "reports": 11024,
+            "targets": 390,
+            "persistence": 96.4151
           },
           {
-            "iso2": "AF",
-            "sources": 48,
-            "reports": 18033,
-            "targets": 1021,
-            "persistence": 204.125
+            "iso2": "BH",
+            "sources": 52,
+            "reports": 1947,
+            "targets": 326,
+            "persistence": 143.2885
           },
           {
-            "iso2": "BA",
-            "sources": 47,
-            "reports": 30540,
-            "targets": 852,
-            "persistence": 143.8936
+            "iso2": "CG",
+            "sources": 50,
+            "reports": 609,
+            "targets": 181,
+            "persistence": 78.38
+          },
+          {
+            "iso2": "MK",
+            "sources": 50,
+            "reports": 26572,
+            "targets": 661,
+            "persistence": 209.46
           },
           {
             "iso2": "SY",
+            "sources": 48,
+            "reports": 19365,
+            "targets": 814,
+            "persistence": 149.7292
+          },
+          {
+            "iso2": "SN",
             "sources": 47,
-            "reports": 19010,
-            "targets": 746,
-            "persistence": 159.1702
+            "reports": 35273,
+            "targets": 1112,
+            "persistence": 107.3191
           },
           {
             "iso2": "UG",
             "sources": 47,
-            "reports": 14846,
-            "targets": 1058,
-            "persistence": 281.6809
+            "reports": 14070,
+            "targets": 1026,
+            "persistence": 269.9574
           },
           {
-            "iso2": "SN",
-            "sources": 42,
-            "reports": 34385,
-            "targets": 1077,
-            "persistence": 116.3095
+            "iso2": "AF",
+            "sources": 46,
+            "reports": 18015,
+            "targets": 1011,
+            "persistence": 212.8478
           },
           {
             "iso2": "AO",
-            "sources": 41,
-            "reports": 12099,
-            "targets": 583,
-            "persistence": 159.5366
+            "sources": 42,
+            "reports": 12817,
+            "targets": 559,
+            "persistence": 160.9762
+          },
+          {
+            "iso2": "BA",
+            "sources": 42,
+            "reports": 30506,
+            "targets": 845,
+            "persistence": 155.0238
           },
           {
             "iso2": "MZ",
+            "sources": 41,
+            "reports": 11368,
+            "targets": 1159,
+            "persistence": 252.4878
+          },
+          {
+            "iso2": "LB",
             "sources": 40,
-            "reports": 11191,
-            "targets": 1182,
-            "persistence": 277.075
+            "reports": 2833,
+            "targets": 679,
+            "persistence": 285.0
           },
           {
             "iso2": "BW",
             "sources": 37,
-            "reports": 24572,
-            "targets": 779,
-            "persistence": 247.5946
+            "reports": 32113,
+            "targets": 780,
+            "persistence": 250.9189
           },
           {
             "iso2": "ZM",
             "sources": 36,
-            "reports": 19078,
-            "targets": 802,
-            "persistence": 146.6389
+            "reports": 19183,
+            "targets": 804,
+            "persistence": 150.8056
           },
           {
             "iso2": "GP",
             "sources": 33,
-            "reports": 8078,
-            "targets": 502,
-            "persistence": 116.697
-          },
-          {
-            "iso2": "NI",
-            "sources": 33,
-            "reports": 8087,
-            "targets": 847,
-            "persistence": 210.9697
-          },
-          {
-            "iso2": "ZW",
-            "sources": 33,
-            "reports": 19618,
-            "targets": 452,
-            "persistence": 265.5152
+            "reports": 10120,
+            "targets": 516,
+            "persistence": 123.4848
           },
           {
             "iso2": "MT",
-            "sources": 32,
-            "reports": 3367,
-            "targets": 531,
-            "persistence": 230.2813
-          },
-          {
-            "iso2": "LY",
-            "sources": 31,
-            "reports": 14993,
-            "targets": 529,
-            "persistence": 129.2258
+            "sources": 33,
+            "reports": 6085,
+            "targets": 517,
+            "persistence": 194.6364
           },
           {
             "iso2": "RE",
-            "sources": 31,
-            "reports": 1682,
-            "targets": 295,
-            "persistence": 172.4839
+            "sources": 29,
+            "reports": 1672,
+            "targets": 289,
+            "persistence": 186.7241
+          },
+          {
+            "iso2": "ZW",
+            "sources": 29,
+            "reports": 19544,
+            "targets": 418,
+            "persistence": 287.4138
           },
           {
             "iso2": "MQ",
-            "sources": 26,
-            "reports": 5265,
-            "targets": 270,
-            "persistence": 116.0385
+            "sources": 28,
+            "reports": 7098,
+            "targets": 280,
+            "persistence": 116.1786
           },
           {
-            "iso2": "RW",
-            "sources": 26,
-            "reports": 19609,
-            "targets": 396,
-            "persistence": 201.4615
+            "iso2": "LY",
+            "sources": 27,
+            "reports": 14979,
+            "targets": 524,
+            "persistence": 129.0741
+          },
+          {
+            "iso2": "NI",
+            "sources": 27,
+            "reports": 7930,
+            "targets": 764,
+            "persistence": 245.5556
           },
           {
             "iso2": "BN",
-            "sources": 23,
-            "reports": 5013,
-            "targets": 469,
-            "persistence": 312.5652
+            "sources": 24,
+            "reports": 5163,
+            "targets": 471,
+            "persistence": 307.5
           },
           {
             "iso2": "MV",
             "sources": 22,
-            "reports": 1067,
-            "targets": 156,
-            "persistence": 366.5
+            "reports": 1077,
+            "targets": 152,
+            "persistence": 371.6364
           },
           {
             "iso2": "BS",
-            "sources": 20,
-            "reports": 1617,
-            "targets": 173,
-            "persistence": 116.25
+            "sources": 21,
+            "reports": 6064,
+            "targets": 181,
+            "persistence": 105.7619
           },
           {
             "iso2": "GA",
             "sources": 20,
-            "reports": 1561,
-            "targets": 213,
-            "persistence": 148.8
+            "reports": 1663,
+            "targets": 205,
+            "persistence": 137.2
+          },
+          {
+            "iso2": "RW",
+            "sources": 19,
+            "reports": 19567,
+            "targets": 380,
+            "persistence": 222.4211
           },
           {
             "iso2": "ME",
             "sources": 17,
             "reports": 4342,
             "targets": 75,
-            "persistence": 143.7059
+            "persistence": 149.8824
           },
           {
             "iso2": "CW",
             "sources": 16,
-            "reports": 4485,
-            "targets": 139,
-            "persistence": 163.9375
-          },
-          {
-            "iso2": "ML",
-            "sources": 14,
-            "reports": 411,
-            "targets": 210,
-            "persistence": 104.8571
-          },
-          {
-            "iso2": "NA",
-            "sources": 14,
-            "reports": 456,
-            "targets": 58,
-            "persistence": 172.5714
-          },
-          {
-            "iso2": "IM",
-            "sources": 13,
-            "reports": 22443,
-            "targets": 262,
-            "persistence": 99.0769
-          },
-          {
-            "iso2": "AD",
-            "sources": 12,
-            "reports": 15380,
-            "targets": 69,
-            "persistence": 125.25
-          },
-          {
-            "iso2": "CD",
-            "sources": 12,
-            "reports": 4042,
-            "targets": 134,
-            "persistence": 122.4167
+            "reports": 4487,
+            "targets": 137,
+            "persistence": 161.3125
           },
           {
             "iso2": "GL",
-            "sources": 12,
-            "reports": 1407,
-            "targets": 25,
-            "persistence": 32.0833
+            "sources": 14,
+            "reports": 3364,
+            "targets": 49,
+            "persistence": 35.2143
+          },
+          {
+            "iso2": "KN",
+            "sources": 13,
+            "reports": 26527,
+            "targets": 1697,
+            "persistence": 23.2308
+          },
+          {
+            "iso2": "ML",
+            "sources": 13,
+            "reports": 433,
+            "targets": 209,
+            "persistence": 108.6923
+          },
+          {
+            "iso2": "BT",
+            "sources": 11,
+            "reports": 1486,
+            "targets": 171,
+            "persistence": 225.6364
           },
           {
             "iso2": "MC",
-            "sources": 12,
-            "reports": 13170,
-            "targets": 220,
-            "persistence": 80.1667
+            "sources": 11,
+            "reports": 13396,
+            "targets": 219,
+            "persistence": 90.2727
           },
           {
             "iso2": "MG",
-            "sources": 12,
-            "reports": 1021,
-            "targets": 181,
-            "persistence": 273.6667
+            "sources": 11,
+            "reports": 1018,
+            "targets": 179,
+            "persistence": 297.6364
           },
           {
-            "iso2": "ER",
+            "iso2": "MW",
             "sources": 11,
-            "reports": 1690785,
-            "targets": 1365,
-            "persistence": 167.0909
-          },
-          {
-            "iso2": "GF",
-            "sources": 11,
-            "reports": 1363,
-            "targets": 231,
-            "persistence": 142.4545
-          },
-          {
-            "iso2": "SR",
-            "sources": 11,
-            "reports": 2498,
-            "targets": 51,
-            "persistence": 295.2727
+            "reports": 7441,
+            "targets": 501,
+            "persistence": 179.0909
           },
           {
             "iso2": "TM",
             "sources": 11,
-            "reports": 265008,
-            "targets": 379,
-            "persistence": 233.0
+            "reports": 488766,
+            "targets": 374,
+            "persistence": 225.2727
           },
           {
             "iso2": "BJ",
             "sources": 10,
             "reports": 344,
             "targets": 19,
-            "persistence": 102.9
+            "persistence": 104.2
           },
           {
-            "iso2": "BT",
+            "iso2": "CD",
             "sources": 10,
-            "reports": 1470,
-            "targets": 170,
-            "persistence": 238.0
-          },
-          {
-            "iso2": "BZ",
-            "sources": 10,
-            "reports": 413,
-            "targets": 106,
-            "persistence": 160.3
+            "reports": 4013,
+            "targets": 131,
+            "persistence": 129.7
           },
           {
             "iso2": "DJ",
             "sources": 10,
             "reports": 439,
             "targets": 43,
-            "persistence": 231.5
+            "persistence": 240.9
+          },
+          {
+            "iso2": "GF",
+            "sources": 10,
+            "reports": 1193,
+            "targets": 200,
+            "persistence": 156.2
+          },
+          {
+            "iso2": "GM",
+            "sources": 10,
+            "reports": 402,
+            "targets": 70,
+            "persistence": 61.9
           },
           {
             "iso2": "GY",
             "sources": 10,
-            "reports": 685,
-            "targets": 27,
-            "persistence": 260.0
+            "reports": 563,
+            "targets": 28,
+            "persistence": 231.0
           },
           {
-            "iso2": "MW",
+            "iso2": "IM",
             "sources": 10,
-            "reports": 8678,
-            "targets": 540,
-            "persistence": 201.5
+            "reports": 12015,
+            "targets": 232,
+            "persistence": 113.7
+          },
+          {
+            "iso2": "NA",
+            "sources": 10,
+            "reports": 448,
+            "targets": 73,
+            "persistence": 183.0
+          },
+          {
+            "iso2": "AD",
+            "sources": 9,
+            "reports": 11830,
+            "targets": 70,
+            "persistence": 127.1111
+          },
+          {
+            "iso2": "BZ",
+            "sources": 9,
+            "reports": 310,
+            "targets": 100,
+            "persistence": 162.7778
+          },
+          {
+            "iso2": "ER",
+            "sources": 9,
+            "reports": 1579827,
+            "targets": 1055,
+            "persistence": 172.0
+          },
+          {
+            "iso2": "KY",
+            "sources": 9,
+            "reports": 742,
+            "targets": 46,
+            "persistence": 75.2222
           },
           {
             "iso2": "NC",
             "sources": 9,
             "reports": 733,
             "targets": 37,
-            "persistence": 159.0
+            "persistence": 165.3333
           },
           {
             "iso2": "SD",
             "sources": 9,
-            "reports": 769,
-            "targets": 229,
-            "persistence": 182.0
+            "reports": 1100,
+            "targets": 232,
+            "persistence": 185.5556
+          },
+          {
+            "iso2": "SR",
+            "sources": 9,
+            "reports": 2486,
+            "targets": 49,
+            "persistence": 364.5556
           },
           {
             "iso2": "SZ",
             "sources": 9,
             "reports": 1097,
             "targets": 206,
-            "persistence": 124.2222
+            "persistence": 125.2222
           },
           {
-            "iso2": "AG",
+            "iso2": "BB",
             "sources": 8,
-            "reports": 907,
-            "targets": 59,
-            "persistence": 70.875
+            "reports": 482,
+            "targets": 26,
+            "persistence": 262.625
           },
           {
             "iso2": "CV",
             "sources": 8,
             "reports": 157,
             "targets": 54,
-            "persistence": 64.875
+            "persistence": 69.75
           },
           {
             "iso2": "FJ",
             "sources": 8,
             "reports": 205,
             "targets": 20,
-            "persistence": 100.875
-          },
-          {
-            "iso2": "GM",
-            "sources": 8,
-            "reports": 366,
-            "targets": 67,
-            "persistence": 77.25
-          },
-          {
-            "iso2": "KY",
-            "sources": 8,
-            "reports": 381,
-            "targets": 45,
-            "persistence": 76.75
+            "persistence": 108.5
           },
           {
             "iso2": "LR",
             "sources": 8,
             "reports": 794,
             "targets": 83,
-            "persistence": 363.75
-          },
-          {
-            "iso2": "BB",
-            "sources": 7,
-            "reports": 455,
-            "targets": 25,
-            "persistence": 294.1429
-          },
-          {
-            "iso2": "KN",
-            "sources": 7,
-            "reports": 8074,
-            "targets": 655,
-            "persistence": 26.8571
+            "persistence": 370.625
           },
           {
             "iso2": "SO",
+            "sources": 8,
+            "reports": 459786,
+            "targets": 23,
+            "persistence": 86.375
+          },
+          {
+            "iso2": "AG",
             "sources": 7,
-            "reports": 185930,
+            "reports": 16494,
             "targets": 22,
-            "persistence": 90.0
+            "persistence": 87.7143
+          },
+          {
+            "iso2": "MR",
+            "sources": 7,
+            "reports": 18938,
+            "targets": 552,
+            "persistence": 101.7143
           },
           {
             "iso2": "BM",
             "sources": 6,
             "reports": 2471,
             "targets": 63,
-            "persistence": 116.3333
-          },
-          {
-            "iso2": "GQ",
-            "sources": 6,
-            "reports": 162,
-            "targets": 38,
-            "persistence": 57.3333
-          },
-          {
-            "iso2": "MR",
-            "sources": 6,
-            "reports": 18478,
-            "targets": 549,
-            "persistence": 114.5
-          },
-          {
-            "iso2": "AW",
-            "sources": 5,
-            "reports": 14168,
-            "targets": 25,
-            "persistence": 153.4
+            "persistence": 120.5
           },
           {
             "iso2": "GU",
-            "sources": 5,
-            "reports": 723,
-            "targets": 137,
-            "persistence": 652.4
+            "sources": 6,
+            "reports": 743,
+            "targets": 138,
+            "persistence": 546.5
           },
           {
-            "iso2": "LC",
+            "iso2": "GQ",
             "sources": 5,
-            "reports": 1533,
-            "targets": 5,
-            "persistence": 57.2
+            "reports": 157,
+            "targets": 37,
+            "persistence": 56.8
           },
           {
-            "iso2": "LI",
+            "iso2": "KM",
             "sources": 5,
-            "reports": 494,
-            "targets": 28,
-            "persistence": 91.6
+            "reports": 12723,
+            "targets": 79,
+            "persistence": 440.4
           },
           {
-            "iso2": "PF",
-            "sources": 5,
-            "reports": 247,
-            "targets": 59,
-            "persistence": 346.0
+            "iso2": "AW",
+            "sources": 4,
+            "reports": 13673,
+            "targets": 23,
+            "persistence": 179.0
           },
           {
             "iso2": "FO",
             "sources": 4,
             "reports": 3704,
             "targets": 19,
-            "persistence": 151.0
+            "persistence": 157.0
           },
           {
             "iso2": "GN",
@@ -2078,25 +2064,25 @@
             "persistence": 95.0
           },
           {
-            "iso2": "HT",
-            "sources": 4,
-            "reports": 1151,
-            "targets": 116,
-            "persistence": 129.5
-          },
-          {
             "iso2": "JE",
             "sources": 4,
             "reports": 3210,
             "targets": 54,
-            "persistence": 160.0
+            "persistence": 168.25
+          },
+          {
+            "iso2": "LI",
+            "sources": 4,
+            "reports": 538,
+            "targets": 27,
+            "persistence": 117.0
           },
           {
             "iso2": "LS",
             "sources": 4,
-            "reports": 2846,
-            "targets": 64,
-            "persistence": 74.75
+            "reports": 9536,
+            "targets": 71,
+            "persistence": 88.5
           },
           {
             "iso2": "NE",
@@ -2106,46 +2092,53 @@
             "persistence": 161.5
           },
           {
-            "iso2": "XX",
+            "iso2": "PF",
             "sources": 4,
-            "reports": 1585426,
-            "targets": 11,
-            "persistence": 463.5
+            "reports": 152,
+            "targets": 49,
+            "persistence": 178.0
           },
           {
-            "iso2": "AI",
-            "sources": 3,
-            "reports": 15791,
-            "targets": 11,
-            "persistence": 58.0
+            "iso2": "TD",
+            "sources": 4,
+            "reports": 17933,
+            "targets": 159,
+            "persistence": 315.75
           },
           {
             "iso2": "BI",
             "sources": 3,
             "reports": 149,
             "targets": 24,
-            "persistence": 578.3333
+            "persistence": 586.0
           },
           {
             "iso2": "CU",
             "sources": 3,
             "reports": 685,
             "targets": 9,
-            "persistence": 90.0
+            "persistence": 101.0
           },
           {
             "iso2": "DM",
             "sources": 3,
             "reports": 193,
             "targets": 110,
-            "persistence": 338.3333
+            "persistence": 358.0
           },
           {
-            "iso2": "KM",
+            "iso2": "HT",
             "sources": 3,
-            "reports": 461,
-            "targets": 77,
-            "persistence": 712.3333
+            "reports": 972,
+            "targets": 12,
+            "persistence": 133.0
+          },
+          {
+            "iso2": "LC",
+            "sources": 3,
+            "reports": 21,
+            "targets": 3,
+            "persistence": 54.0
           },
           {
             "iso2": "PG",
@@ -2162,18 +2155,18 @@
             "persistence": 0.0
           },
           {
-            "iso2": "TD",
-            "sources": 3,
-            "reports": 2236,
-            "targets": 136,
-            "persistence": 411.0
-          },
-          {
             "iso2": "VC",
             "sources": 3,
             "reports": 761,
             "targets": 9,
-            "persistence": 131.0
+            "persistence": 139.0
+          },
+          {
+            "iso2": "AI",
+            "sources": 2,
+            "reports": 7,
+            "targets": 5,
+            "persistence": 1.0
           },
           {
             "iso2": "GD",
@@ -2187,14 +2180,14 @@
             "sources": 2,
             "reports": 59,
             "targets": 8,
-            "persistence": 169.0
+            "persistence": 183.0
           },
           {
             "iso2": "MP",
             "sources": 2,
             "reports": 283,
             "targets": 20,
-            "persistence": 130.5
+            "persistence": 149.5
           },
           {
             "iso2": "SS",
@@ -2204,18 +2197,25 @@
             "persistence": 99.5
           },
           {
+            "iso2": "TL",
+            "sources": 2,
+            "reports": 16001,
+            "targets": 77,
+            "persistence": 56.0
+          },
+          {
             "iso2": "VG",
             "sources": 2,
             "reports": 118,
             "targets": 2,
-            "persistence": 168.0
+            "persistence": 172.0
           },
           {
             "iso2": "VI",
             "sources": 2,
             "reports": 833,
             "targets": 8,
-            "persistence": 86.0
+            "persistence": 98.5
           },
           {
             "iso2": "YE",
@@ -2225,9 +2225,23 @@
             "persistence": 151.5
           },
           {
+            "iso2": "BQ",
+            "sources": 1,
+            "reports": 910,
+            "targets": 3,
+            "persistence": 108.0
+          },
+          {
             "iso2": "CK",
             "sources": 1,
             "reports": 1,
+            "targets": 1,
+            "persistence": 0.0
+          },
+          {
+            "iso2": "GI",
+            "sources": 1,
+            "reports": 17,
             "targets": 1,
             "persistence": 0.0
           },
@@ -2239,6 +2253,13 @@
             "persistence": 249.0
           },
           {
+            "iso2": "ST",
+            "sources": 1,
+            "reports": 203,
+            "targets": 42,
+            "persistence": 5.0
+          },
+          {
             "iso2": "SX",
             "sources": 1,
             "reports": 132,
@@ -2246,11 +2267,11 @@
             "persistence": 686.0
           },
           {
-            "iso2": "TL",
+            "iso2": "XX",
             "sources": 1,
-            "reports": 6,
-            "targets": 1,
-            "persistence": 98.0
+            "reports": 341,
+            "targets": 3,
+            "persistence": 876.0
           },
           {
             "iso2": "YT",
@@ -2260,10 +2281,10 @@
             "persistence": 7.0
           }
         ],
-        "country_rows": 209,
-        "total_sources": 196415,
-        "total_reports": 584005755,
-        "total_targets": 10434371,
+        "country_rows": 212,
+        "total_sources": 191770,
+        "total_reports": 649704211,
+        "total_targets": 10316724,
         "unknown_country_sources": 1,
         "unknown_country_reports": 82,
         "unknown_country_targets": 1,
@@ -2287,7 +2308,7 @@
       "error": null,
       "reason": null,
       "stale_reason": null,
-      "retrieved_at": "2026-12-21T15:27:11+00:00",
+      "retrieved_at": "2026-12-22T21:02:15+00:00",
       "last_attempt_at": null,
       "data": {
         "feed_updated": "2026-03-04 14:28:39 UTC",
@@ -2339,33 +2360,33 @@
       "error": null,
       "reason": null,
       "stale_reason": null,
-      "retrieved_at": "2026-12-21T15:27:11+00:00",
+      "retrieved_at": "2026-12-22T21:02:16+00:00",
       "last_attempt_at": null,
       "data": {
-        "total": 36680,
-        "unknown_country": 8844,
-        "unknown_sector": 2299,
-        "global_finance": 2050,
+        "total": 36767,
+        "unknown_country": 8851,
+        "unknown_sector": 2308,
+        "global_finance": 2054,
         "by_country": [
           {
             "iso2": "US",
-            "count": 12246
+            "count": 12282
           },
           {
             "iso2": "GB",
-            "count": 1360
+            "count": 1363
           },
           {
             "iso2": "DE",
-            "count": 1283
+            "count": 1291
           },
           {
             "iso2": "CA",
-            "count": 1257
+            "count": 1258
           },
           {
             "iso2": "IT",
-            "count": 803
+            "count": 805
           },
           {
             "iso2": "FR",
@@ -2377,15 +2398,15 @@
           },
           {
             "iso2": "IN",
-            "count": 615
+            "count": 616
           },
           {
             "iso2": "AU",
-            "count": 592
+            "count": 597
           },
           {
             "iso2": "ES",
-            "count": 575
+            "count": 578
           },
           {
             "iso2": "JP",
@@ -2397,7 +2418,7 @@
           },
           {
             "iso2": "CH",
-            "count": 318
+            "count": 320
           },
           {
             "iso2": "TW",
@@ -2413,11 +2434,11 @@
           },
           {
             "iso2": "AE",
-            "count": 232
+            "count": 233
           },
           {
             "iso2": "SG",
-            "count": 220
+            "count": 221
           },
           {
             "iso2": "NL",
@@ -2433,11 +2454,11 @@
           },
           {
             "iso2": "BE",
-            "count": 199
+            "count": 200
           },
           {
             "iso2": "MY",
-            "count": 191
+            "count": 192
           },
           {
             "iso2": "SE",
@@ -2449,7 +2470,7 @@
           },
           {
             "iso2": "CO",
-            "count": 173
+            "count": 175
           },
           {
             "iso2": "ID",
@@ -2465,7 +2486,7 @@
           },
           {
             "iso2": "ZA",
-            "count": 151
+            "count": 152
           },
           {
             "iso2": "PL",
@@ -2477,7 +2498,7 @@
           },
           {
             "iso2": "PH",
-            "count": 120
+            "count": 122
           },
           {
             "iso2": "CZ",
@@ -2529,11 +2550,11 @@
           },
           {
             "iso2": "NZ",
-            "count": 70
+            "count": 75
           },
           {
             "iso2": "GR",
-            "count": 57
+            "count": 58
           },
           {
             "iso2": "FI",
@@ -2549,11 +2570,11 @@
           },
           {
             "iso2": "EC",
-            "count": 44
+            "count": 45
           },
           {
             "iso2": "VE",
-            "count": 40
+            "count": 41
           },
           {
             "iso2": "IR",
@@ -2608,6 +2629,10 @@
             "count": 26
           },
           {
+            "iso2": "CR",
+            "count": 25
+          },
+          {
             "iso2": "TN",
             "count": 25
           },
@@ -2628,20 +2653,16 @@
             "count": 24
           },
           {
-            "iso2": "CR",
-            "count": 24
-          },
-          {
             "iso2": "GT",
             "count": 23
           },
           {
-            "iso2": "PR",
+            "iso2": "LK",
             "count": 22
           },
           {
-            "iso2": "LK",
-            "count": 21
+            "iso2": "PR",
+            "count": 22
           },
           {
             "iso2": "JM",
@@ -3135,51 +3156,51 @@
         "by_sector": [
           {
             "sector": "Professional Services",
-            "count": 6561
+            "count": 6579
           },
           {
             "sector": "Manufacturing",
-            "count": 6202
+            "count": 6212
           },
           {
             "sector": "Technology",
-            "count": 4518
+            "count": 4523
           },
           {
             "sector": "Healthcare",
-            "count": 3216
+            "count": 3232
           },
           {
             "sector": "Retail & E-Commerce",
-            "count": 2585
+            "count": 2586
           },
           {
             "sector": "Not Found",
-            "count": 2296
+            "count": 2305
           },
           {
             "sector": "Financial Services",
-            "count": 2050
+            "count": 2054
           },
           {
             "sector": "Transportation",
-            "count": 1625
+            "count": 1627
           },
           {
             "sector": "Education",
-            "count": 1553
+            "count": 1556
           },
           {
             "sector": "Government & Defense",
-            "count": 1511
+            "count": 1515
           },
           {
             "sector": "Agriculture and Food Production",
-            "count": 1427
+            "count": 1429
           },
           {
             "sector": "Other",
-            "count": 1095
+            "count": 1103
           }
         ],
         "by_year": [
@@ -3237,13 +3258,13 @@
           },
           {
             "year": "2026",
-            "count": 11937
+            "count": 12024
           }
         ],
         "top_groups": [
           {
             "name": "qilin",
-            "count": 2798
+            "count": 2800
           },
           {
             "name": "lockbit3",
@@ -3255,7 +3276,7 @@
           },
           {
             "name": "play",
-            "count": 1382
+            "count": 1385
           },
           {
             "name": "clop",
@@ -3267,7 +3288,7 @@
           },
           {
             "name": "incransom",
-            "count": 1102
+            "count": 1106
           },
           {
             "name": "lockbit2",
@@ -3282,15 +3303,15 @@
             "count": 739
           }
         ],
-        "other_groups": 22439,
-        "distinct_groups": 411,
+        "other_groups": 22517,
+        "distinct_groups": 412,
         "africa": {
-          "total": 545,
+          "total": 546,
           "finance": 72,
           "by_country": [
             {
               "iso2": "ZA",
-              "count": 151
+              "count": 152
             },
             {
               "iso2": "EG",
@@ -3496,7 +3517,7 @@
             },
             {
               "sector": "Energy & Utilities",
-              "count": 35
+              "count": 36
             }
           ],
           "top_groups": [
@@ -3606,7 +3627,7 @@
       "error": null,
       "reason": "ABUSECH_AUTH_KEY is not set",
       "stale_reason": null,
-      "retrieved_at": "2026-12-21T15:27:14+00:00",
+      "retrieved_at": "2026-12-22T21:02:18+00:00",
       "last_attempt_at": null,
       "data": null
     },
@@ -3621,7 +3642,7 @@
       "error": null,
       "reason": "ABUSECH_AUTH_KEY is not set",
       "stale_reason": null,
-      "retrieved_at": "2026-12-21T15:27:14+00:00",
+      "retrieved_at": "2026-12-22T21:02:18+00:00",
       "last_attempt_at": null,
       "data": null
     }
@@ -3635,9 +3656,9 @@
       "label": "Afghanistan",
       "region": "Asia",
       "subregion": "Southern Asia",
-      "dshield_sources": 48,
-      "dshield_reports": 18033,
-      "dshield_targets": 1021,
+      "dshield_sources": 46,
+      "dshield_reports": 18015,
+      "dshield_targets": 1011,
       "ransomware_victims": 3,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -3651,9 +3672,9 @@
       "label": "Albania",
       "region": "Europe",
       "subregion": "Southern Europe",
-      "dshield_sources": 118,
-      "dshield_reports": 57423,
-      "dshield_targets": 2035,
+      "dshield_sources": 103,
+      "dshield_reports": 55944,
+      "dshield_targets": 2038,
       "ransomware_victims": 5,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -3667,9 +3688,9 @@
       "label": "Algeria",
       "region": "Africa",
       "subregion": "Northern Africa",
-      "dshield_sources": 199,
-      "dshield_reports": 32457,
-      "dshield_targets": 1625,
+      "dshield_sources": 201,
+      "dshield_reports": 37763,
+      "dshield_targets": 1628,
       "ransomware_victims": 12,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -3699,9 +3720,9 @@
       "label": "Andorra",
       "region": "Europe",
       "subregion": "Southern Europe",
-      "dshield_sources": 12,
-      "dshield_reports": 15380,
-      "dshield_targets": 69,
+      "dshield_sources": 9,
+      "dshield_reports": 11830,
+      "dshield_targets": 70,
       "ransomware_victims": 6,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -3715,9 +3736,9 @@
       "label": "Angola",
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
-      "dshield_sources": 41,
-      "dshield_reports": 12099,
-      "dshield_targets": 583,
+      "dshield_sources": 42,
+      "dshield_reports": 12817,
+      "dshield_targets": 559,
       "ransomware_victims": 12,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -3731,9 +3752,9 @@
       "label": "Anguilla",
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
-      "dshield_sources": 3,
-      "dshield_reports": 15791,
-      "dshield_targets": 11,
+      "dshield_sources": 2,
+      "dshield_reports": 7,
+      "dshield_targets": 5,
       "ransomware_victims": 3,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -3763,9 +3784,9 @@
       "label": "Antigua and Barbuda",
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
-      "dshield_sources": 8,
-      "dshield_reports": 907,
-      "dshield_targets": 59,
+      "dshield_sources": 7,
+      "dshield_reports": 16494,
+      "dshield_targets": 22,
       "ransomware_victims": 4,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -3779,9 +3800,9 @@
       "label": "Argentina",
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
-      "dshield_sources": 3918,
-      "dshield_reports": 393662,
-      "dshield_targets": 46375,
+      "dshield_sources": 3507,
+      "dshield_reports": 657464,
+      "dshield_targets": 41978,
       "ransomware_victims": 238,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -3795,9 +3816,9 @@
       "label": "Armenia",
       "region": "Asia",
       "subregion": "Western Asia",
-      "dshield_sources": 190,
-      "dshield_reports": 119291,
-      "dshield_targets": 3360,
+      "dshield_sources": 176,
+      "dshield_reports": 117858,
+      "dshield_targets": 3277,
       "ransomware_victims": 3,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -3811,9 +3832,9 @@
       "label": "Aruba",
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
-      "dshield_sources": 5,
-      "dshield_reports": 14168,
-      "dshield_targets": 25,
+      "dshield_sources": 4,
+      "dshield_reports": 13673,
+      "dshield_targets": 23,
       "ransomware_victims": 4,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -3827,10 +3848,10 @@
       "label": "Australia",
       "region": "Oceania",
       "subregion": "Australia and New Zealand",
-      "dshield_sources": 1095,
-      "dshield_reports": 1612055,
-      "dshield_targets": 16257,
-      "ransomware_victims": 592,
+      "dshield_sources": 1137,
+      "dshield_reports": 1772967,
+      "dshield_targets": 18019,
+      "ransomware_victims": 597,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -3843,9 +3864,9 @@
       "label": "Austria",
       "region": "Europe",
       "subregion": "Western Europe",
-      "dshield_sources": 331,
-      "dshield_reports": 256108,
-      "dshield_targets": 3002,
+      "dshield_sources": 317,
+      "dshield_reports": 304651,
+      "dshield_targets": 3386,
       "ransomware_victims": 156,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -3859,9 +3880,9 @@
       "label": "Azerbaijan",
       "region": "Asia",
       "subregion": "Western Asia",
-      "dshield_sources": 266,
-      "dshield_reports": 1037040,
-      "dshield_targets": 3150,
+      "dshield_sources": 251,
+      "dshield_reports": 1902375,
+      "dshield_targets": 4569,
       "ransomware_victims": 4,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -3875,9 +3896,9 @@
       "label": "Bahamas",
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
-      "dshield_sources": 20,
-      "dshield_reports": 1617,
-      "dshield_targets": 173,
+      "dshield_sources": 21,
+      "dshield_reports": 6064,
+      "dshield_targets": 181,
       "ransomware_victims": 12,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -3891,9 +3912,9 @@
       "label": "Bahrain",
       "region": "Asia",
       "subregion": "Western Asia",
-      "dshield_sources": 54,
-      "dshield_reports": 1984,
-      "dshield_targets": 359,
+      "dshield_sources": 52,
+      "dshield_reports": 1947,
+      "dshield_targets": 326,
       "ransomware_victims": 10,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -3907,9 +3928,9 @@
       "label": "Bangladesh",
       "region": "Asia",
       "subregion": "Southern Asia",
-      "dshield_sources": 1134,
-      "dshield_reports": 300155,
-      "dshield_targets": 16404,
+      "dshield_sources": 1030,
+      "dshield_reports": 303143,
+      "dshield_targets": 15693,
       "ransomware_victims": 30,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -3923,9 +3944,9 @@
       "label": "Barbados",
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
-      "dshield_sources": 7,
-      "dshield_reports": 455,
-      "dshield_targets": 25,
+      "dshield_sources": 8,
+      "dshield_reports": 482,
+      "dshield_targets": 26,
       "ransomware_victims": 10,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -3939,9 +3960,9 @@
       "label": "Belarus",
       "region": "Europe",
       "subregion": "Eastern Europe",
-      "dshield_sources": 143,
-      "dshield_reports": 8227,
-      "dshield_targets": 608,
+      "dshield_sources": 144,
+      "dshield_reports": 12749,
+      "dshield_targets": 574,
       "ransomware_victims": 5,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -3955,10 +3976,10 @@
       "label": "Belgium",
       "region": "Europe",
       "subregion": "Western Europe",
-      "dshield_sources": 1009,
-      "dshield_reports": 4370652,
-      "dshield_targets": 153102,
-      "ransomware_victims": 199,
+      "dshield_sources": 1101,
+      "dshield_reports": 6159978,
+      "dshield_targets": 188861,
+      "ransomware_victims": 200,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -3971,9 +3992,9 @@
       "label": "Belize",
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
-      "dshield_sources": 10,
-      "dshield_reports": 413,
-      "dshield_targets": 106,
+      "dshield_sources": 9,
+      "dshield_reports": 310,
+      "dshield_targets": 100,
       "ransomware_victims": 5,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -4019,9 +4040,9 @@
       "label": "Bhutan",
       "region": "Asia",
       "subregion": "Southern Asia",
-      "dshield_sources": 10,
-      "dshield_reports": 1470,
-      "dshield_targets": 170,
+      "dshield_sources": 11,
+      "dshield_reports": 1486,
+      "dshield_targets": 171,
       "ransomware_victims": 1,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -4035,9 +4056,9 @@
       "label": "Bolivia",
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
-      "dshield_sources": 189,
-      "dshield_reports": 177003,
-      "dshield_targets": 4622,
+      "dshield_sources": 183,
+      "dshield_reports": 182014,
+      "dshield_targets": 4681,
       "ransomware_victims": 16,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -4051,9 +4072,9 @@
       "label": "Bonaire, Sint Eustatius and Saba",
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
-      "dshield_sources": 0,
-      "dshield_reports": 0,
-      "dshield_targets": 0,
+      "dshield_sources": 1,
+      "dshield_reports": 910,
+      "dshield_targets": 3,
       "ransomware_victims": 0,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -4067,9 +4088,9 @@
       "label": "Bosnia and Herzegovina",
       "region": "Europe",
       "subregion": "Southern Europe",
-      "dshield_sources": 47,
-      "dshield_reports": 30540,
-      "dshield_targets": 852,
+      "dshield_sources": 42,
+      "dshield_reports": 30506,
+      "dshield_targets": 845,
       "ransomware_victims": 5,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -4084,8 +4105,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "dshield_sources": 37,
-      "dshield_reports": 24572,
-      "dshield_targets": 779,
+      "dshield_reports": 32113,
+      "dshield_targets": 780,
       "ransomware_victims": 9,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -4115,9 +4136,9 @@
       "label": "Brazil",
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
-      "dshield_sources": 6050,
-      "dshield_reports": 5315772,
-      "dshield_targets": 99283,
+      "dshield_sources": 5894,
+      "dshield_reports": 5765399,
+      "dshield_targets": 100551,
       "ransomware_victims": 677,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -4147,9 +4168,9 @@
       "label": "Brunei",
       "region": "Asia",
       "subregion": "South-eastern Asia",
-      "dshield_sources": 23,
-      "dshield_reports": 5013,
-      "dshield_targets": 469,
+      "dshield_sources": 24,
+      "dshield_reports": 5163,
+      "dshield_targets": 471,
       "ransomware_victims": 0,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -4163,9 +4184,9 @@
       "label": "Bulgaria",
       "region": "Europe",
       "subregion": "Eastern Europe",
-      "dshield_sources": 1035,
-      "dshield_reports": 65330528,
-      "dshield_targets": 85408,
+      "dshield_sources": 1043,
+      "dshield_reports": 64545965,
+      "dshield_targets": 87733,
       "ransomware_victims": 50,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -4179,9 +4200,9 @@
       "label": "Burkina Faso",
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
-      "dshield_sources": 58,
-      "dshield_reports": 3812,
-      "dshield_targets": 740,
+      "dshield_sources": 54,
+      "dshield_reports": 3730,
+      "dshield_targets": 710,
       "ransomware_victims": 1,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -4227,9 +4248,9 @@
       "label": "Cambodia",
       "region": "Asia",
       "subregion": "South-eastern Asia",
-      "dshield_sources": 143,
-      "dshield_reports": 52668,
-      "dshield_targets": 2241,
+      "dshield_sources": 136,
+      "dshield_reports": 55521,
+      "dshield_targets": 2234,
       "ransomware_victims": 5,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -4243,9 +4264,9 @@
       "label": "Cameroon",
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
-      "dshield_sources": 62,
-      "dshield_reports": 30291,
-      "dshield_targets": 1059,
+      "dshield_sources": 63,
+      "dshield_reports": 32632,
+      "dshield_targets": 1272,
       "ransomware_victims": 7,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -4259,10 +4280,10 @@
       "label": "Canada",
       "region": "Americas",
       "subregion": "Northern America",
-      "dshield_sources": 6626,
-      "dshield_reports": 41117242,
-      "dshield_targets": 83882,
-      "ransomware_victims": 1257,
+      "dshield_sources": 8537,
+      "dshield_reports": 44293649,
+      "dshield_targets": 96396,
+      "ransomware_victims": 1258,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -4275,9 +4296,9 @@
       "label": "Cayman Islands",
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
-      "dshield_sources": 8,
-      "dshield_reports": 381,
-      "dshield_targets": 45,
+      "dshield_sources": 9,
+      "dshield_reports": 742,
+      "dshield_targets": 46,
       "ransomware_victims": 3,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -4307,9 +4328,9 @@
       "label": "Chad",
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
-      "dshield_sources": 3,
-      "dshield_reports": 2236,
-      "dshield_targets": 136,
+      "dshield_sources": 4,
+      "dshield_reports": 17933,
+      "dshield_targets": 159,
       "ransomware_victims": 3,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -4323,9 +4344,9 @@
       "label": "Chile",
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
-      "dshield_sources": 846,
-      "dshield_reports": 229569,
-      "dshield_targets": 10553,
+      "dshield_sources": 802,
+      "dshield_reports": 221173,
+      "dshield_targets": 9802,
       "ransomware_victims": 104,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -4339,9 +4360,9 @@
       "label": "China",
       "region": "Asia",
       "subregion": "Eastern Asia",
-      "dshield_sources": 29367,
-      "dshield_reports": 12347657,
-      "dshield_targets": 717255,
+      "dshield_sources": 28524,
+      "dshield_reports": 14099746,
+      "dshield_targets": 707090,
       "ransomware_victims": 166,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -4387,10 +4408,10 @@
       "label": "Colombia",
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
-      "dshield_sources": 1006,
-      "dshield_reports": 177068,
-      "dshield_targets": 16692,
-      "ransomware_victims": 173,
+      "dshield_sources": 910,
+      "dshield_reports": 175591,
+      "dshield_targets": 15597,
+      "ransomware_victims": 175,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -4403,9 +4424,9 @@
       "label": "Comoros",
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
-      "dshield_sources": 3,
-      "dshield_reports": 461,
-      "dshield_targets": 77,
+      "dshield_sources": 5,
+      "dshield_reports": 12723,
+      "dshield_targets": 79,
       "ransomware_victims": 0,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -4419,9 +4440,9 @@
       "label": "Congo",
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
-      "dshield_sources": 68,
-      "dshield_reports": 800,
-      "dshield_targets": 221,
+      "dshield_sources": 50,
+      "dshield_reports": 609,
+      "dshield_targets": 181,
       "ransomware_victims": 1,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -4435,9 +4456,9 @@
       "label": "DR Congo",
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
-      "dshield_sources": 12,
-      "dshield_reports": 4042,
-      "dshield_targets": 134,
+      "dshield_sources": 10,
+      "dshield_reports": 4013,
+      "dshield_targets": 131,
       "ransomware_victims": 2,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -4467,10 +4488,10 @@
       "label": "Costa Rica",
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
-      "dshield_sources": 127,
-      "dshield_reports": 8844,
-      "dshield_targets": 1666,
-      "ransomware_victims": 24,
+      "dshield_sources": 114,
+      "dshield_reports": 9120,
+      "dshield_targets": 1625,
+      "ransomware_victims": 25,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -4483,9 +4504,9 @@
       "label": "Croatia",
       "region": "Europe",
       "subregion": "Southern Europe",
-      "dshield_sources": 86,
-      "dshield_reports": 29928,
-      "dshield_targets": 566,
+      "dshield_sources": 92,
+      "dshield_reports": 34810,
+      "dshield_targets": 578,
       "ransomware_victims": 34,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -4516,8 +4537,8 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "dshield_sources": 16,
-      "dshield_reports": 4485,
-      "dshield_targets": 139,
+      "dshield_reports": 4487,
+      "dshield_targets": 137,
       "ransomware_victims": 2,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -4531,9 +4552,9 @@
       "label": "Cyprus",
       "region": "Asia",
       "subregion": "Western Asia",
-      "dshield_sources": 76,
-      "dshield_reports": 37341,
-      "dshield_targets": 921,
+      "dshield_sources": 78,
+      "dshield_reports": 41437,
+      "dshield_targets": 799,
       "ransomware_victims": 24,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -4547,9 +4568,9 @@
       "label": "Czechia",
       "region": "Europe",
       "subregion": "Eastern Europe",
-      "dshield_sources": 379,
-      "dshield_reports": 445633,
-      "dshield_targets": 3132,
+      "dshield_sources": 370,
+      "dshield_reports": 655686,
+      "dshield_targets": 3274,
       "ransomware_victims": 113,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -4563,9 +4584,9 @@
       "label": "Côte d'Ivoire",
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
-      "dshield_sources": 105,
-      "dshield_reports": 7906,
-      "dshield_targets": 992,
+      "dshield_sources": 104,
+      "dshield_reports": 4708,
+      "dshield_targets": 915,
       "ransomware_victims": 7,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -4579,9 +4600,9 @@
       "label": "Denmark",
       "region": "Europe",
       "subregion": "Northern Europe",
-      "dshield_sources": 301,
-      "dshield_reports": 8108397,
-      "dshield_targets": 2750,
+      "dshield_sources": 294,
+      "dshield_reports": 8304045,
+      "dshield_targets": 2741,
       "ransomware_victims": 99,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -4627,9 +4648,9 @@
       "label": "Dominican Republic",
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
-      "dshield_sources": 272,
-      "dshield_reports": 51730,
-      "dshield_targets": 2671,
+      "dshield_sources": 255,
+      "dshield_reports": 48426,
+      "dshield_targets": 2539,
       "ransomware_victims": 33,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -4643,10 +4664,10 @@
       "label": "Ecuador",
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
-      "dshield_sources": 396,
-      "dshield_reports": 58837,
-      "dshield_targets": 4205,
-      "ransomware_victims": 44,
+      "dshield_sources": 362,
+      "dshield_reports": 58174,
+      "dshield_targets": 3998,
+      "ransomware_victims": 45,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -4659,9 +4680,9 @@
       "label": "Egypt",
       "region": "Africa",
       "subregion": "Northern Africa",
-      "dshield_sources": 532,
-      "dshield_reports": 132735,
-      "dshield_targets": 12357,
+      "dshield_sources": 507,
+      "dshield_reports": 138274,
+      "dshield_targets": 12008,
       "ransomware_victims": 84,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -4675,9 +4696,9 @@
       "label": "El Salvador",
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
-      "dshield_sources": 69,
-      "dshield_reports": 52540,
-      "dshield_targets": 1028,
+      "dshield_sources": 54,
+      "dshield_reports": 56048,
+      "dshield_targets": 914,
       "ransomware_victims": 12,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -4691,9 +4712,9 @@
       "label": "Equatorial Guinea",
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
-      "dshield_sources": 6,
-      "dshield_reports": 162,
-      "dshield_targets": 38,
+      "dshield_sources": 5,
+      "dshield_reports": 157,
+      "dshield_targets": 37,
       "ransomware_victims": 0,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -4707,9 +4728,9 @@
       "label": "Eritrea",
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
-      "dshield_sources": 11,
-      "dshield_reports": 1690785,
-      "dshield_targets": 1365,
+      "dshield_sources": 9,
+      "dshield_reports": 1579827,
+      "dshield_targets": 1055,
       "ransomware_victims": 0,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -4723,9 +4744,9 @@
       "label": "Estonia",
       "region": "Europe",
       "subregion": "Northern Europe",
-      "dshield_sources": 87,
-      "dshield_reports": 78664,
-      "dshield_targets": 929,
+      "dshield_sources": 96,
+      "dshield_reports": 129675,
+      "dshield_targets": 915,
       "ransomware_victims": 6,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -4755,9 +4776,9 @@
       "label": "Ethiopia",
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
-      "dshield_sources": 216,
-      "dshield_reports": 82453,
-      "dshield_targets": 6356,
+      "dshield_sources": 202,
+      "dshield_reports": 88213,
+      "dshield_targets": 6481,
       "ransomware_victims": 7,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -4819,9 +4840,9 @@
       "label": "Finland",
       "region": "Europe",
       "subregion": "Northern Europe",
-      "dshield_sources": 558,
-      "dshield_reports": 593144,
-      "dshield_targets": 7547,
+      "dshield_sources": 565,
+      "dshield_reports": 1087142,
+      "dshield_targets": 8443,
       "ransomware_victims": 53,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -4835,9 +4856,9 @@
       "label": "France",
       "region": "Europe",
       "subregion": "Western Europe",
-      "dshield_sources": 3655,
-      "dshield_reports": 45479872,
-      "dshield_targets": 195056,
+      "dshield_sources": 3569,
+      "dshield_reports": 46099430,
+      "dshield_targets": 198952,
       "ransomware_victims": 792,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -4851,9 +4872,9 @@
       "label": "French Guiana",
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
-      "dshield_sources": 11,
-      "dshield_reports": 1363,
-      "dshield_targets": 231,
+      "dshield_sources": 10,
+      "dshield_reports": 1193,
+      "dshield_targets": 200,
       "ransomware_victims": 0,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -4867,9 +4888,9 @@
       "label": "French Polynesia",
       "region": "Oceania",
       "subregion": "Polynesia",
-      "dshield_sources": 5,
-      "dshield_reports": 247,
-      "dshield_targets": 59,
+      "dshield_sources": 4,
+      "dshield_reports": 152,
+      "dshield_targets": 49,
       "ransomware_victims": 0,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -4900,8 +4921,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "dshield_sources": 20,
-      "dshield_reports": 1561,
-      "dshield_targets": 213,
+      "dshield_reports": 1663,
+      "dshield_targets": 205,
       "ransomware_victims": 6,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -4915,9 +4936,9 @@
       "label": "Gambia",
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
-      "dshield_sources": 8,
-      "dshield_reports": 366,
-      "dshield_targets": 67,
+      "dshield_sources": 10,
+      "dshield_reports": 402,
+      "dshield_targets": 70,
       "ransomware_victims": 1,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -4931,9 +4952,9 @@
       "label": "Georgia",
       "region": "Asia",
       "subregion": "Western Asia",
-      "dshield_sources": 319,
-      "dshield_reports": 90896,
-      "dshield_targets": 5342,
+      "dshield_sources": 298,
+      "dshield_reports": 96513,
+      "dshield_targets": 5091,
       "ransomware_victims": 7,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -4947,10 +4968,10 @@
       "label": "Germany",
       "region": "Europe",
       "subregion": "Western Europe",
-      "dshield_sources": 5260,
-      "dshield_reports": 22682801,
-      "dshield_targets": 442432,
-      "ransomware_victims": 1283,
+      "dshield_sources": 5383,
+      "dshield_reports": 24387607,
+      "dshield_targets": 450683,
+      "ransomware_victims": 1291,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -4963,9 +4984,9 @@
       "label": "Ghana",
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
-      "dshield_sources": 59,
-      "dshield_reports": 62548,
-      "dshield_targets": 1375,
+      "dshield_sources": 57,
+      "dshield_reports": 94059,
+      "dshield_targets": 1382,
       "ransomware_victims": 12,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -4979,9 +5000,9 @@
       "label": "Gibraltar",
       "region": "Europe",
       "subregion": "Southern Europe",
-      "dshield_sources": 0,
-      "dshield_reports": 0,
-      "dshield_targets": 0,
+      "dshield_sources": 1,
+      "dshield_reports": 17,
+      "dshield_targets": 1,
       "ransomware_victims": 0,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -4995,10 +5016,10 @@
       "label": "Greece",
       "region": "Europe",
       "subregion": "Southern Europe",
-      "dshield_sources": 935,
-      "dshield_reports": 694868,
-      "dshield_targets": 5665,
-      "ransomware_victims": 57,
+      "dshield_sources": 934,
+      "dshield_reports": 751346,
+      "dshield_targets": 5728,
+      "ransomware_victims": 58,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -5011,9 +5032,9 @@
       "label": "Greenland",
       "region": "Americas",
       "subregion": "Northern America",
-      "dshield_sources": 12,
-      "dshield_reports": 1407,
-      "dshield_targets": 25,
+      "dshield_sources": 14,
+      "dshield_reports": 3364,
+      "dshield_targets": 49,
       "ransomware_victims": 1,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -5044,8 +5065,8 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "dshield_sources": 33,
-      "dshield_reports": 8078,
-      "dshield_targets": 502,
+      "dshield_reports": 10120,
+      "dshield_targets": 516,
       "ransomware_victims": 1,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -5059,9 +5080,9 @@
       "label": "Guam",
       "region": "Oceania",
       "subregion": "Micronesia",
-      "dshield_sources": 5,
-      "dshield_reports": 723,
-      "dshield_targets": 137,
+      "dshield_sources": 6,
+      "dshield_reports": 743,
+      "dshield_targets": 138,
       "ransomware_victims": 0,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -5075,9 +5096,9 @@
       "label": "Guatemala",
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
-      "dshield_sources": 651,
-      "dshield_reports": 31756,
-      "dshield_targets": 2572,
+      "dshield_sources": 617,
+      "dshield_reports": 37779,
+      "dshield_targets": 2591,
       "ransomware_victims": 23,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -5140,8 +5161,8 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "dshield_sources": 10,
-      "dshield_reports": 685,
-      "dshield_targets": 27,
+      "dshield_reports": 563,
+      "dshield_targets": 28,
       "ransomware_victims": 1,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -5155,9 +5176,9 @@
       "label": "Haiti",
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
-      "dshield_sources": 4,
-      "dshield_reports": 1151,
-      "dshield_targets": 116,
+      "dshield_sources": 3,
+      "dshield_reports": 972,
+      "dshield_targets": 12,
       "ransomware_victims": 4,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -5203,9 +5224,9 @@
       "label": "Honduras",
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
-      "dshield_sources": 57,
-      "dshield_reports": 8089,
-      "dshield_targets": 569,
+      "dshield_sources": 55,
+      "dshield_reports": 12841,
+      "dshield_targets": 621,
       "ransomware_victims": 5,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -5219,9 +5240,9 @@
       "label": "Hong Kong",
       "region": "Asia",
       "subregion": "Eastern Asia",
-      "dshield_sources": 2230,
-      "dshield_reports": 7074952,
-      "dshield_targets": 177224,
+      "dshield_sources": 2141,
+      "dshield_reports": 7427595,
+      "dshield_targets": 180524,
       "ransomware_victims": 125,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -5235,9 +5256,9 @@
       "label": "Hungary",
       "region": "Europe",
       "subregion": "Eastern Europe",
-      "dshield_sources": 299,
-      "dshield_reports": 116206,
-      "dshield_targets": 1859,
+      "dshield_sources": 350,
+      "dshield_reports": 238323,
+      "dshield_targets": 1977,
       "ransomware_victims": 34,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -5251,9 +5272,9 @@
       "label": "Iceland",
       "region": "Europe",
       "subregion": "Northern Europe",
-      "dshield_sources": 109,
-      "dshield_reports": 468778,
-      "dshield_targets": 1227,
+      "dshield_sources": 104,
+      "dshield_reports": 556794,
+      "dshield_targets": 1461,
       "ransomware_victims": 8,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -5267,10 +5288,10 @@
       "label": "India",
       "region": "Asia",
       "subregion": "Southern Asia",
-      "dshield_sources": 4377,
-      "dshield_reports": 3069063,
-      "dshield_targets": 98695,
-      "ransomware_victims": 615,
+      "dshield_sources": 4203,
+      "dshield_reports": 3336451,
+      "dshield_targets": 99517,
+      "ransomware_victims": 616,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -5283,9 +5304,9 @@
       "label": "Indonesia",
       "region": "Asia",
       "subregion": "South-eastern Asia",
-      "dshield_sources": 2142,
-      "dshield_reports": 2482006,
-      "dshield_targets": 47585,
+      "dshield_sources": 2053,
+      "dshield_reports": 2706983,
+      "dshield_targets": 46377,
       "ransomware_victims": 173,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -5299,9 +5320,9 @@
       "label": "Iran",
       "region": "Asia",
       "subregion": "Southern Asia",
-      "dshield_sources": 878,
-      "dshield_reports": 1599311,
-      "dshield_targets": 21724,
+      "dshield_sources": 1017,
+      "dshield_reports": 1972568,
+      "dshield_targets": 21628,
       "ransomware_victims": 39,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -5315,9 +5336,9 @@
       "label": "Iraq",
       "region": "Asia",
       "subregion": "Western Asia",
-      "dshield_sources": 293,
-      "dshield_reports": 144503,
-      "dshield_targets": 7557,
+      "dshield_sources": 274,
+      "dshield_reports": 145299,
+      "dshield_targets": 7493,
       "ransomware_victims": 9,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -5331,9 +5352,9 @@
       "label": "Ireland",
       "region": "Europe",
       "subregion": "Northern Europe",
-      "dshield_sources": 464,
-      "dshield_reports": 315760,
-      "dshield_targets": 5707,
+      "dshield_sources": 436,
+      "dshield_reports": 334085,
+      "dshield_targets": 5346,
       "ransomware_victims": 92,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -5347,9 +5368,9 @@
       "label": "Isle of Man",
       "region": "Europe",
       "subregion": "Northern Europe",
-      "dshield_sources": 13,
-      "dshield_reports": 22443,
-      "dshield_targets": 262,
+      "dshield_sources": 10,
+      "dshield_reports": 12015,
+      "dshield_targets": 232,
       "ransomware_victims": 0,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -5363,9 +5384,9 @@
       "label": "Israel",
       "region": "Asia",
       "subregion": "Western Asia",
-      "dshield_sources": 310,
-      "dshield_reports": 59173,
-      "dshield_targets": 5228,
+      "dshield_sources": 386,
+      "dshield_reports": 98170,
+      "dshield_targets": 9686,
       "ransomware_victims": 201,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -5379,10 +5400,10 @@
       "label": "Italy",
       "region": "Europe",
       "subregion": "Southern Europe",
-      "dshield_sources": 929,
-      "dshield_reports": 1637180,
-      "dshield_targets": 15327,
-      "ransomware_victims": 803,
+      "dshield_sources": 927,
+      "dshield_reports": 1862239,
+      "dshield_targets": 15654,
+      "ransomware_victims": 805,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -5395,9 +5416,9 @@
       "label": "Jamaica",
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
-      "dshield_sources": 58,
-      "dshield_reports": 2575,
-      "dshield_targets": 842,
+      "dshield_sources": 54,
+      "dshield_reports": 2559,
+      "dshield_targets": 835,
       "ransomware_victims": 18,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -5411,9 +5432,9 @@
       "label": "Japan",
       "region": "Asia",
       "subregion": "Eastern Asia",
-      "dshield_sources": 2733,
-      "dshield_reports": 4589174,
-      "dshield_targets": 194112,
+      "dshield_sources": 2519,
+      "dshield_reports": 4561525,
+      "dshield_targets": 195089,
       "ransomware_victims": 387,
       "feodo_c2": 1,
       "feodo_c2_online": 0,
@@ -5443,9 +5464,9 @@
       "label": "Jordan",
       "region": "Asia",
       "subregion": "Western Asia",
-      "dshield_sources": 102,
-      "dshield_reports": 5860,
-      "dshield_targets": 1344,
+      "dshield_sources": 101,
+      "dshield_reports": 6389,
+      "dshield_targets": 1333,
       "ransomware_victims": 27,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -5459,9 +5480,9 @@
       "label": "Kazakhstan",
       "region": "Asia",
       "subregion": "Central Asia",
-      "dshield_sources": 487,
-      "dshield_reports": 2475145,
-      "dshield_targets": 12445,
+      "dshield_sources": 475,
+      "dshield_reports": 3278583,
+      "dshield_targets": 13332,
       "ransomware_victims": 4,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -5475,9 +5496,9 @@
       "label": "Kenya",
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
-      "dshield_sources": 488,
-      "dshield_reports": 84524,
-      "dshield_targets": 7875,
+      "dshield_sources": 451,
+      "dshield_reports": 81942,
+      "dshield_targets": 7529,
       "ransomware_victims": 31,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -5523,9 +5544,9 @@
       "label": "South Korea",
       "region": "Asia",
       "subregion": "Eastern Asia",
-      "dshield_sources": 3066,
-      "dshield_reports": 3263554,
-      "dshield_targets": 139529,
+      "dshield_sources": 3007,
+      "dshield_reports": 3639404,
+      "dshield_targets": 138882,
       "ransomware_victims": 177,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -5539,9 +5560,9 @@
       "label": "Kuwait",
       "region": "Asia",
       "subregion": "Western Asia",
-      "dshield_sources": 67,
-      "dshield_reports": 13900,
-      "dshield_targets": 1263,
+      "dshield_sources": 65,
+      "dshield_reports": 13818,
+      "dshield_targets": 1209,
       "ransomware_victims": 26,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -5555,9 +5576,9 @@
       "label": "Kyrgyzstan",
       "region": "Asia",
       "subregion": "Central Asia",
-      "dshield_sources": 93,
-      "dshield_reports": 37786,
-      "dshield_targets": 1507,
+      "dshield_sources": 89,
+      "dshield_reports": 46712,
+      "dshield_targets": 1471,
       "ransomware_victims": 0,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -5571,9 +5592,9 @@
       "label": "Laos",
       "region": "Asia",
       "subregion": "South-eastern Asia",
-      "dshield_sources": 61,
-      "dshield_reports": 6744,
-      "dshield_targets": 660,
+      "dshield_sources": 58,
+      "dshield_reports": 9111,
+      "dshield_targets": 649,
       "ransomware_victims": 6,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -5587,9 +5608,9 @@
       "label": "Latvia",
       "region": "Europe",
       "subregion": "Northern Europe",
-      "dshield_sources": 166,
-      "dshield_reports": 79426,
-      "dshield_targets": 2460,
+      "dshield_sources": 153,
+      "dshield_reports": 79993,
+      "dshield_targets": 2440,
       "ransomware_victims": 8,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -5603,9 +5624,9 @@
       "label": "Lebanon",
       "region": "Asia",
       "subregion": "Western Asia",
-      "dshield_sources": 49,
-      "dshield_reports": 2873,
-      "dshield_targets": 699,
+      "dshield_sources": 40,
+      "dshield_reports": 2833,
+      "dshield_targets": 679,
       "ransomware_victims": 18,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -5620,8 +5641,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "dshield_sources": 4,
-      "dshield_reports": 2846,
-      "dshield_targets": 64,
+      "dshield_reports": 9536,
+      "dshield_targets": 71,
       "ransomware_victims": 1,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -5651,9 +5672,9 @@
       "label": "Libya",
       "region": "Africa",
       "subregion": "Northern Africa",
-      "dshield_sources": 31,
-      "dshield_reports": 14993,
-      "dshield_targets": 529,
+      "dshield_sources": 27,
+      "dshield_reports": 14979,
+      "dshield_targets": 524,
       "ransomware_victims": 6,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -5667,9 +5688,9 @@
       "label": "Liechtenstein",
       "region": "Europe",
       "subregion": "Western Europe",
-      "dshield_sources": 5,
-      "dshield_reports": 494,
-      "dshield_targets": 28,
+      "dshield_sources": 4,
+      "dshield_reports": 538,
+      "dshield_targets": 27,
       "ransomware_victims": 1,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -5683,9 +5704,9 @@
       "label": "Lithuania",
       "region": "Europe",
       "subregion": "Northern Europe",
-      "dshield_sources": 498,
-      "dshield_reports": 2042635,
-      "dshield_targets": 90831,
+      "dshield_sources": 492,
+      "dshield_reports": 2131791,
+      "dshield_targets": 93218,
       "ransomware_victims": 10,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -5699,9 +5720,9 @@
       "label": "Luxembourg",
       "region": "Europe",
       "subregion": "Western Europe",
-      "dshield_sources": 97,
-      "dshield_reports": 367303,
-      "dshield_targets": 1995,
+      "dshield_sources": 88,
+      "dshield_reports": 157740,
+      "dshield_targets": 1988,
       "ransomware_victims": 31,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -5715,9 +5736,9 @@
       "label": "Macao",
       "region": "Asia",
       "subregion": "Eastern Asia",
-      "dshield_sources": 59,
-      "dshield_reports": 166683,
-      "dshield_targets": 1995,
+      "dshield_sources": 56,
+      "dshield_reports": 168626,
+      "dshield_targets": 1904,
       "ransomware_victims": 4,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -5731,9 +5752,9 @@
       "label": "Madagascar",
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
-      "dshield_sources": 12,
-      "dshield_reports": 1021,
-      "dshield_targets": 181,
+      "dshield_sources": 11,
+      "dshield_reports": 1018,
+      "dshield_targets": 179,
       "ransomware_victims": 2,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -5747,9 +5768,9 @@
       "label": "Malawi",
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
-      "dshield_sources": 10,
-      "dshield_reports": 8678,
-      "dshield_targets": 540,
+      "dshield_sources": 11,
+      "dshield_reports": 7441,
+      "dshield_targets": 501,
       "ransomware_victims": 0,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -5763,10 +5784,10 @@
       "label": "Malaysia",
       "region": "Asia",
       "subregion": "South-eastern Asia",
-      "dshield_sources": 1270,
-      "dshield_reports": 771875,
-      "dshield_targets": 146619,
-      "ransomware_victims": 191,
+      "dshield_sources": 1234,
+      "dshield_reports": 1007285,
+      "dshield_targets": 145267,
+      "ransomware_victims": 192,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -5780,8 +5801,8 @@
       "region": "Asia",
       "subregion": "Southern Asia",
       "dshield_sources": 22,
-      "dshield_reports": 1067,
-      "dshield_targets": 156,
+      "dshield_reports": 1077,
+      "dshield_targets": 152,
       "ransomware_victims": 4,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -5795,9 +5816,9 @@
       "label": "Mali",
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
-      "dshield_sources": 14,
-      "dshield_reports": 411,
-      "dshield_targets": 210,
+      "dshield_sources": 13,
+      "dshield_reports": 433,
+      "dshield_targets": 209,
       "ransomware_victims": 3,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -5811,9 +5832,9 @@
       "label": "Malta",
       "region": "Europe",
       "subregion": "Southern Europe",
-      "dshield_sources": 32,
-      "dshield_reports": 3367,
-      "dshield_targets": 531,
+      "dshield_sources": 33,
+      "dshield_reports": 6085,
+      "dshield_targets": 517,
       "ransomware_victims": 10,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -5843,9 +5864,9 @@
       "label": "Martinique",
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
-      "dshield_sources": 26,
-      "dshield_reports": 5265,
-      "dshield_targets": 270,
+      "dshield_sources": 28,
+      "dshield_reports": 7098,
+      "dshield_targets": 280,
       "ransomware_victims": 1,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -5859,9 +5880,9 @@
       "label": "Mauritania",
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
-      "dshield_sources": 6,
-      "dshield_reports": 18478,
-      "dshield_targets": 549,
+      "dshield_sources": 7,
+      "dshield_reports": 18938,
+      "dshield_targets": 552,
       "ransomware_victims": 1,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -5875,9 +5896,9 @@
       "label": "Mauritius",
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
-      "dshield_sources": 55,
-      "dshield_reports": 187010,
-      "dshield_targets": 1352,
+      "dshield_sources": 57,
+      "dshield_reports": 187958,
+      "dshield_targets": 1384,
       "ransomware_victims": 10,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -5907,9 +5928,9 @@
       "label": "Mexico",
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
-      "dshield_sources": 1574,
-      "dshield_reports": 588720,
-      "dshield_targets": 22593,
+      "dshield_sources": 1460,
+      "dshield_reports": 657475,
+      "dshield_targets": 21557,
       "ransomware_victims": 380,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -5939,9 +5960,9 @@
       "label": "Moldova",
       "region": "Europe",
       "subregion": "Eastern Europe",
-      "dshield_sources": 223,
-      "dshield_reports": 124371,
-      "dshield_targets": 4263,
+      "dshield_sources": 216,
+      "dshield_reports": 128090,
+      "dshield_targets": 4518,
       "ransomware_victims": 5,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -5955,9 +5976,9 @@
       "label": "Monaco",
       "region": "Europe",
       "subregion": "Western Europe",
-      "dshield_sources": 12,
-      "dshield_reports": 13170,
-      "dshield_targets": 220,
+      "dshield_sources": 11,
+      "dshield_reports": 13396,
+      "dshield_targets": 219,
       "ransomware_victims": 5,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -5971,9 +5992,9 @@
       "label": "Mongolia",
       "region": "Asia",
       "subregion": "Eastern Asia",
-      "dshield_sources": 158,
-      "dshield_reports": 68586,
-      "dshield_targets": 3634,
+      "dshield_sources": 151,
+      "dshield_reports": 69872,
+      "dshield_targets": 3599,
       "ransomware_victims": 9,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -6019,9 +6040,9 @@
       "label": "Morocco",
       "region": "Africa",
       "subregion": "Northern Africa",
-      "dshield_sources": 231,
-      "dshield_reports": 118517,
-      "dshield_targets": 4391,
+      "dshield_sources": 236,
+      "dshield_reports": 120468,
+      "dshield_targets": 4501,
       "ransomware_victims": 37,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -6035,9 +6056,9 @@
       "label": "Mozambique",
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
-      "dshield_sources": 40,
-      "dshield_reports": 11191,
-      "dshield_targets": 1182,
+      "dshield_sources": 41,
+      "dshield_reports": 11368,
+      "dshield_targets": 1159,
       "ransomware_victims": 4,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -6051,9 +6072,9 @@
       "label": "Myanmar",
       "region": "Asia",
       "subregion": "South-eastern Asia",
-      "dshield_sources": 454,
-      "dshield_reports": 295251,
-      "dshield_targets": 4145,
+      "dshield_sources": 389,
+      "dshield_reports": 279199,
+      "dshield_targets": 4080,
       "ransomware_victims": 11,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -6067,9 +6088,9 @@
       "label": "Namibia",
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
-      "dshield_sources": 14,
-      "dshield_reports": 456,
-      "dshield_targets": 58,
+      "dshield_sources": 10,
+      "dshield_reports": 448,
+      "dshield_targets": 73,
       "ransomware_victims": 16,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -6099,9 +6120,9 @@
       "label": "Nepal",
       "region": "Asia",
       "subregion": "Southern Asia",
-      "dshield_sources": 213,
-      "dshield_reports": 26977,
-      "dshield_targets": 2422,
+      "dshield_sources": 196,
+      "dshield_reports": 27056,
+      "dshield_targets": 2395,
       "ransomware_victims": 4,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -6115,9 +6136,9 @@
       "label": "Netherlands",
       "region": "Europe",
       "subregion": "Western Europe",
-      "dshield_sources": 4607,
-      "dshield_reports": 36994366,
-      "dshield_targets": 223864,
+      "dshield_sources": 4486,
+      "dshield_reports": 39560215,
+      "dshield_targets": 228633,
       "ransomware_victims": 215,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -6147,10 +6168,10 @@
       "label": "New Zealand",
       "region": "Oceania",
       "subregion": "Australia and New Zealand",
-      "dshield_sources": 237,
-      "dshield_reports": 169753,
-      "dshield_targets": 1763,
-      "ransomware_victims": 70,
+      "dshield_sources": 241,
+      "dshield_reports": 207078,
+      "dshield_targets": 1822,
+      "ransomware_victims": 75,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -6163,9 +6184,9 @@
       "label": "Nicaragua",
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
-      "dshield_sources": 33,
-      "dshield_reports": 8087,
-      "dshield_targets": 847,
+      "dshield_sources": 27,
+      "dshield_reports": 7930,
+      "dshield_targets": 764,
       "ransomware_victims": 5,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -6195,9 +6216,9 @@
       "label": "Nigeria",
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
-      "dshield_sources": 345,
-      "dshield_reports": 977776,
-      "dshield_targets": 19116,
+      "dshield_sources": 308,
+      "dshield_reports": 985693,
+      "dshield_targets": 19244,
       "ransomware_victims": 27,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -6243,9 +6264,9 @@
       "label": "North Macedonia",
       "region": "Europe",
       "subregion": "Southern Europe",
-      "dshield_sources": 53,
-      "dshield_reports": 26718,
-      "dshield_targets": 692,
+      "dshield_sources": 50,
+      "dshield_reports": 26572,
+      "dshield_targets": 661,
       "ransomware_victims": 12,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -6275,9 +6296,9 @@
       "label": "Norway",
       "region": "Europe",
       "subregion": "Northern Europe",
-      "dshield_sources": 287,
-      "dshield_reports": 534641,
-      "dshield_targets": 3099,
+      "dshield_sources": 290,
+      "dshield_reports": 592600,
+      "dshield_targets": 3075,
       "ransomware_victims": 76,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -6291,9 +6312,9 @@
       "label": "Oman",
       "region": "Asia",
       "subregion": "Western Asia",
-      "dshield_sources": 77,
-      "dshield_reports": 3413,
-      "dshield_targets": 665,
+      "dshield_sources": 79,
+      "dshield_reports": 4469,
+      "dshield_targets": 666,
       "ransomware_victims": 25,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -6307,9 +6328,9 @@
       "label": "Pakistan",
       "region": "Asia",
       "subregion": "Southern Asia",
-      "dshield_sources": 6107,
-      "dshield_reports": 5387258,
-      "dshield_targets": 117073,
+      "dshield_sources": 5723,
+      "dshield_reports": 7092575,
+      "dshield_targets": 116611,
       "ransomware_victims": 49,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -6339,9 +6360,9 @@
       "label": "Palestine, State of",
       "region": "Asia",
       "subregion": "Western Asia",
-      "dshield_sources": 83,
-      "dshield_reports": 4596,
-      "dshield_targets": 970,
+      "dshield_sources": 77,
+      "dshield_reports": 4440,
+      "dshield_targets": 933,
       "ransomware_victims": 9,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -6355,9 +6376,9 @@
       "label": "Panama",
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
-      "dshield_sources": 116,
-      "dshield_reports": 1303708,
-      "dshield_targets": 6110,
+      "dshield_sources": 114,
+      "dshield_reports": 1318804,
+      "dshield_targets": 6458,
       "ransomware_victims": 24,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -6387,9 +6408,9 @@
       "label": "Paraguay",
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
-      "dshield_sources": 188,
-      "dshield_reports": 10111,
-      "dshield_targets": 1667,
+      "dshield_sources": 180,
+      "dshield_reports": 27234,
+      "dshield_targets": 1676,
       "ransomware_victims": 18,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -6403,9 +6424,9 @@
       "label": "Peru",
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
-      "dshield_sources": 232,
-      "dshield_reports": 107918,
-      "dshield_targets": 4329,
+      "dshield_sources": 219,
+      "dshield_reports": 108565,
+      "dshield_targets": 4212,
       "ransomware_victims": 99,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -6419,10 +6440,10 @@
       "label": "Philippines",
       "region": "Asia",
       "subregion": "South-eastern Asia",
-      "dshield_sources": 788,
-      "dshield_reports": 1232881,
-      "dshield_targets": 19426,
-      "ransomware_victims": 120,
+      "dshield_sources": 717,
+      "dshield_reports": 1336336,
+      "dshield_targets": 19202,
+      "ransomware_victims": 122,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -6451,9 +6472,9 @@
       "label": "Poland",
       "region": "Europe",
       "subregion": "Eastern Europe",
-      "dshield_sources": 792,
-      "dshield_reports": 806902,
-      "dshield_targets": 8674,
+      "dshield_sources": 1039,
+      "dshield_reports": 1010471,
+      "dshield_targets": 9279,
       "ransomware_victims": 150,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -6467,9 +6488,9 @@
       "label": "Portugal",
       "region": "Europe",
       "subregion": "Southern Europe",
-      "dshield_sources": 774,
-      "dshield_reports": 1425735,
-      "dshield_targets": 140785,
+      "dshield_sources": 792,
+      "dshield_reports": 1577438,
+      "dshield_targets": 144530,
       "ransomware_victims": 103,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -6484,8 +6505,8 @@
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
       "dshield_sources": 152,
-      "dshield_reports": 14250,
-      "dshield_targets": 1300,
+      "dshield_reports": 20596,
+      "dshield_targets": 1278,
       "ransomware_victims": 22,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -6499,9 +6520,9 @@
       "label": "Qatar",
       "region": "Asia",
       "subregion": "Western Asia",
-      "dshield_sources": 80,
-      "dshield_reports": 33578,
-      "dshield_targets": 511,
+      "dshield_sources": 65,
+      "dshield_reports": 19468,
+      "dshield_targets": 460,
       "ransomware_victims": 26,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -6515,9 +6536,9 @@
       "label": "Romania",
       "region": "Europe",
       "subregion": "Eastern Europe",
-      "dshield_sources": 502,
-      "dshield_reports": 5273070,
-      "dshield_targets": 15850,
+      "dshield_sources": 520,
+      "dshield_reports": 7024204,
+      "dshield_targets": 16355,
       "ransomware_victims": 79,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -6531,9 +6552,9 @@
       "label": "Russia",
       "region": "Europe",
       "subregion": "Eastern Europe",
-      "dshield_sources": 8844,
-      "dshield_reports": 7215983,
-      "dshield_targets": 116245,
+      "dshield_sources": 8446,
+      "dshield_reports": 11860976,
+      "dshield_targets": 114203,
       "ransomware_victims": 89,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -6547,9 +6568,9 @@
       "label": "Rwanda",
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
-      "dshield_sources": 26,
-      "dshield_reports": 19609,
-      "dshield_targets": 396,
+      "dshield_sources": 19,
+      "dshield_reports": 19567,
+      "dshield_targets": 380,
       "ransomware_victims": 2,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -6563,9 +6584,9 @@
       "label": "Réunion",
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
-      "dshield_sources": 31,
-      "dshield_reports": 1682,
-      "dshield_targets": 295,
+      "dshield_sources": 29,
+      "dshield_reports": 1672,
+      "dshield_targets": 289,
       "ransomware_victims": 2,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -6611,9 +6632,9 @@
       "label": "Saint Kitts and Nevis",
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
-      "dshield_sources": 7,
-      "dshield_reports": 8074,
-      "dshield_targets": 655,
+      "dshield_sources": 13,
+      "dshield_reports": 26527,
+      "dshield_targets": 1697,
       "ransomware_victims": 2,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -6627,9 +6648,9 @@
       "label": "Saint Lucia",
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
-      "dshield_sources": 5,
-      "dshield_reports": 1533,
-      "dshield_targets": 5,
+      "dshield_sources": 3,
+      "dshield_reports": 21,
+      "dshield_targets": 3,
       "ransomware_victims": 1,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -6723,9 +6744,9 @@
       "label": "Sao Tome and Principe",
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
-      "dshield_sources": 0,
-      "dshield_reports": 0,
-      "dshield_targets": 0,
+      "dshield_sources": 1,
+      "dshield_reports": 203,
+      "dshield_targets": 42,
       "ransomware_victims": 0,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -6739,9 +6760,9 @@
       "label": "Saudi Arabia",
       "region": "Asia",
       "subregion": "Western Asia",
-      "dshield_sources": 215,
-      "dshield_reports": 12645,
-      "dshield_targets": 2197,
+      "dshield_sources": 222,
+      "dshield_reports": 18892,
+      "dshield_targets": 2212,
       "ransomware_victims": 100,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -6755,9 +6776,9 @@
       "label": "Senegal",
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
-      "dshield_sources": 42,
-      "dshield_reports": 34385,
-      "dshield_targets": 1077,
+      "dshield_sources": 47,
+      "dshield_reports": 35273,
+      "dshield_targets": 1112,
       "ransomware_victims": 10,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -6771,9 +6792,9 @@
       "label": "Serbia",
       "region": "Europe",
       "subregion": "Southern Europe",
-      "dshield_sources": 172,
-      "dshield_reports": 30067,
-      "dshield_targets": 1620,
+      "dshield_sources": 165,
+      "dshield_reports": 30973,
+      "dshield_targets": 1582,
       "ransomware_victims": 16,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -6787,9 +6808,9 @@
       "label": "Seychelles",
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
-      "dshield_sources": 213,
-      "dshield_reports": 2583333,
-      "dshield_targets": 20682,
+      "dshield_sources": 207,
+      "dshield_reports": 3055155,
+      "dshield_targets": 21654,
       "ransomware_victims": 3,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -6819,10 +6840,10 @@
       "label": "Singapore",
       "region": "Asia",
       "subregion": "South-eastern Asia",
-      "dshield_sources": 2479,
-      "dshield_reports": 10556739,
-      "dshield_targets": 209475,
-      "ransomware_victims": 220,
+      "dshield_sources": 2585,
+      "dshield_reports": 12391340,
+      "dshield_targets": 210276,
+      "ransomware_victims": 221,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -6851,9 +6872,9 @@
       "label": "Slovakia",
       "region": "Europe",
       "subregion": "Eastern Europe",
-      "dshield_sources": 134,
-      "dshield_reports": 151251,
-      "dshield_targets": 1104,
+      "dshield_sources": 136,
+      "dshield_reports": 214456,
+      "dshield_targets": 978,
       "ransomware_victims": 27,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -6867,9 +6888,9 @@
       "label": "Slovenia",
       "region": "Europe",
       "subregion": "Southern Europe",
-      "dshield_sources": 151,
-      "dshield_reports": 339239,
-      "dshield_targets": 5610,
+      "dshield_sources": 160,
+      "dshield_reports": 448769,
+      "dshield_targets": 7168,
       "ransomware_victims": 11,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -6899,9 +6920,9 @@
       "label": "Somalia",
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
-      "dshield_sources": 7,
-      "dshield_reports": 185930,
-      "dshield_targets": 22,
+      "dshield_sources": 8,
+      "dshield_reports": 459786,
+      "dshield_targets": 23,
       "ransomware_victims": 1,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -6915,10 +6936,10 @@
       "label": "South Africa",
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
-      "dshield_sources": 877,
-      "dshield_reports": 394076,
-      "dshield_targets": 11453,
-      "ransomware_victims": 151,
+      "dshield_sources": 837,
+      "dshield_reports": 448108,
+      "dshield_targets": 10998,
+      "ransomware_victims": 152,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -6963,10 +6984,10 @@
       "label": "Spain",
       "region": "Europe",
       "subregion": "Southern Europe",
-      "dshield_sources": 1099,
-      "dshield_reports": 618679,
-      "dshield_targets": 13839,
-      "ransomware_victims": 575,
+      "dshield_sources": 1103,
+      "dshield_reports": 956054,
+      "dshield_targets": 13920,
+      "ransomware_victims": 578,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -6979,10 +7000,10 @@
       "label": "Sri Lanka",
       "region": "Asia",
       "subregion": "Southern Asia",
-      "dshield_sources": 100,
-      "dshield_reports": 66121,
-      "dshield_targets": 3107,
-      "ransomware_victims": 21,
+      "dshield_sources": 102,
+      "dshield_reports": 67070,
+      "dshield_targets": 3196,
+      "ransomware_victims": 22,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -6996,8 +7017,8 @@
       "region": "Africa",
       "subregion": "Northern Africa",
       "dshield_sources": 9,
-      "dshield_reports": 769,
-      "dshield_targets": 229,
+      "dshield_reports": 1100,
+      "dshield_targets": 232,
       "ransomware_victims": 4,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -7011,9 +7032,9 @@
       "label": "Suriname",
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
-      "dshield_sources": 11,
-      "dshield_reports": 2498,
-      "dshield_targets": 51,
+      "dshield_sources": 9,
+      "dshield_reports": 2486,
+      "dshield_targets": 49,
       "ransomware_victims": 0,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -7043,9 +7064,9 @@
       "label": "Sweden",
       "region": "Europe",
       "subregion": "Northern Europe",
-      "dshield_sources": 1423,
-      "dshield_reports": 2198905,
-      "dshield_targets": 30089,
+      "dshield_sources": 1395,
+      "dshield_reports": 2642186,
+      "dshield_targets": 29988,
       "ransomware_victims": 188,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -7059,10 +7080,10 @@
       "label": "Switzerland",
       "region": "Europe",
       "subregion": "Western Europe",
-      "dshield_sources": 1586,
-      "dshield_reports": 7343622,
-      "dshield_targets": 47528,
-      "ransomware_victims": 318,
+      "dshield_sources": 1578,
+      "dshield_reports": 7939948,
+      "dshield_targets": 48417,
+      "ransomware_victims": 320,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -7075,9 +7096,9 @@
       "label": "Syria",
       "region": "Asia",
       "subregion": "Western Asia",
-      "dshield_sources": 47,
-      "dshield_reports": 19010,
-      "dshield_targets": 746,
+      "dshield_sources": 48,
+      "dshield_reports": 19365,
+      "dshield_targets": 814,
       "ransomware_victims": 2,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -7091,9 +7112,9 @@
       "label": "Taiwan",
       "region": "",
       "subregion": "",
-      "dshield_sources": 2118,
-      "dshield_reports": 1014770,
-      "dshield_targets": 39718,
+      "dshield_sources": 1847,
+      "dshield_reports": 1083569,
+      "dshield_targets": 38600,
       "ransomware_victims": 255,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -7107,9 +7128,9 @@
       "label": "Tajikistan",
       "region": "Asia",
       "subregion": "Central Asia",
-      "dshield_sources": 76,
-      "dshield_reports": 9454,
-      "dshield_targets": 884,
+      "dshield_sources": 63,
+      "dshield_reports": 14876,
+      "dshield_targets": 870,
       "ransomware_victims": 1,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -7123,9 +7144,9 @@
       "label": "Tanzania",
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
-      "dshield_sources": 76,
-      "dshield_reports": 37172,
-      "dshield_targets": 1039,
+      "dshield_sources": 80,
+      "dshield_reports": 44895,
+      "dshield_targets": 1076,
       "ransomware_victims": 15,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -7139,9 +7160,9 @@
       "label": "Thailand",
       "region": "Asia",
       "subregion": "South-eastern Asia",
-      "dshield_sources": 1566,
-      "dshield_reports": 721676,
-      "dshield_targets": 38691,
+      "dshield_sources": 1277,
+      "dshield_reports": 958014,
+      "dshield_targets": 38714,
       "ransomware_victims": 253,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -7155,9 +7176,9 @@
       "label": "Timor-Leste",
       "region": "Asia",
       "subregion": "South-eastern Asia",
-      "dshield_sources": 1,
-      "dshield_reports": 6,
-      "dshield_targets": 1,
+      "dshield_sources": 2,
+      "dshield_reports": 16001,
+      "dshield_targets": 77,
       "ransomware_victims": 3,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -7171,9 +7192,9 @@
       "label": "Togo",
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
-      "dshield_sources": 73,
-      "dshield_reports": 4443,
-      "dshield_targets": 850,
+      "dshield_sources": 66,
+      "dshield_reports": 4424,
+      "dshield_targets": 793,
       "ransomware_victims": 0,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -7219,9 +7240,9 @@
       "label": "Trinidad and Tobago",
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
-      "dshield_sources": 61,
-      "dshield_reports": 9066,
-      "dshield_targets": 252,
+      "dshield_sources": 59,
+      "dshield_reports": 9532,
+      "dshield_targets": 257,
       "ransomware_victims": 13,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -7235,9 +7256,9 @@
       "label": "Tunisia",
       "region": "Africa",
       "subregion": "Northern Africa",
-      "dshield_sources": 311,
-      "dshield_reports": 82248,
-      "dshield_targets": 4000,
+      "dshield_sources": 305,
+      "dshield_reports": 80958,
+      "dshield_targets": 3805,
       "ransomware_victims": 25,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -7252,8 +7273,8 @@
       "region": "Asia",
       "subregion": "Central Asia",
       "dshield_sources": 11,
-      "dshield_reports": 265008,
-      "dshield_targets": 379,
+      "dshield_reports": 488766,
+      "dshield_targets": 374,
       "ransomware_victims": 0,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -7299,9 +7320,9 @@
       "label": "Türkiye",
       "region": "Asia",
       "subregion": "Western Asia",
-      "dshield_sources": 1264,
-      "dshield_reports": 1313988,
-      "dshield_targets": 26441,
+      "dshield_sources": 1234,
+      "dshield_reports": 1316160,
+      "dshield_targets": 26244,
       "ransomware_victims": 209,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -7316,8 +7337,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "dshield_sources": 47,
-      "dshield_reports": 14846,
-      "dshield_targets": 1058,
+      "dshield_reports": 14070,
+      "dshield_targets": 1026,
       "ransomware_victims": 5,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -7331,9 +7352,9 @@
       "label": "Ukraine",
       "region": "Europe",
       "subregion": "Eastern Europe",
-      "dshield_sources": 5157,
-      "dshield_reports": 1051462,
-      "dshield_targets": 76533,
+      "dshield_sources": 4666,
+      "dshield_reports": 1100029,
+      "dshield_targets": 72225,
       "ransomware_victims": 13,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -7347,10 +7368,10 @@
       "label": "United Arab Emirates",
       "region": "Asia",
       "subregion": "Western Asia",
-      "dshield_sources": 571,
-      "dshield_reports": 3163804,
-      "dshield_targets": 121055,
-      "ransomware_victims": 232,
+      "dshield_sources": 584,
+      "dshield_reports": 3473540,
+      "dshield_targets": 121912,
+      "ransomware_victims": 233,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -7363,10 +7384,10 @@
       "label": "United Kingdom",
       "region": "Europe",
       "subregion": "Northern Europe",
-      "dshield_sources": 5935,
-      "dshield_reports": 30640165,
-      "dshield_targets": 1040676,
-      "ransomware_victims": 1360,
+      "dshield_sources": 5953,
+      "dshield_reports": 32481509,
+      "dshield_targets": 1046887,
+      "ransomware_victims": 1363,
       "feodo_c2": 1,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -7395,10 +7416,10 @@
       "label": "United States",
       "region": "Americas",
       "subregion": "Northern America",
-      "dshield_sources": 48577,
-      "dshield_reports": 209654953,
-      "dshield_targets": 4952683,
-      "ransomware_victims": 12246,
+      "dshield_sources": 46631,
+      "dshield_reports": 242867055,
+      "dshield_targets": 4765916,
+      "ransomware_victims": 12282,
       "feodo_c2": 3,
       "feodo_c2_online": 1,
       "abusech_ips": null
@@ -7411,9 +7432,9 @@
       "label": "Uruguay",
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
-      "dshield_sources": 49,
-      "dshield_reports": 10560,
-      "dshield_targets": 376,
+      "dshield_sources": 53,
+      "dshield_reports": 11024,
+      "dshield_targets": 390,
       "ransomware_victims": 24,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -7427,9 +7448,9 @@
       "label": "Uzbekistan",
       "region": "Asia",
       "subregion": "Central Asia",
-      "dshield_sources": 2036,
-      "dshield_reports": 181938,
-      "dshield_targets": 31458,
+      "dshield_sources": 1875,
+      "dshield_reports": 168592,
+      "dshield_targets": 29196,
       "ransomware_victims": 6,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -7459,10 +7480,10 @@
       "label": "Venezuela",
       "region": "Americas",
       "subregion": "Latin America and the Caribbean",
-      "dshield_sources": 677,
-      "dshield_reports": 84517,
-      "dshield_targets": 7287,
-      "ransomware_victims": 40,
+      "dshield_sources": 610,
+      "dshield_reports": 90557,
+      "dshield_targets": 6905,
+      "ransomware_victims": 41,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
       "abusech_ips": null
@@ -7475,9 +7496,9 @@
       "label": "Vietnam",
       "region": "Asia",
       "subregion": "South-eastern Asia",
-      "dshield_sources": 1651,
-      "dshield_reports": 2036889,
-      "dshield_targets": 46577,
+      "dshield_sources": 1582,
+      "dshield_reports": 3782122,
+      "dshield_targets": 46811,
       "ransomware_victims": 97,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -7556,8 +7577,8 @@
       "region": "",
       "subregion": "",
       "dshield_sources": 57,
-      "dshield_reports": 4263,
-      "dshield_targets": 915,
+      "dshield_reports": 4231,
+      "dshield_targets": 898,
       "ransomware_victims": 0,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -7571,9 +7592,9 @@
       "label": "Unknown code",
       "region": "",
       "subregion": "",
-      "dshield_sources": 4,
-      "dshield_reports": 1585426,
-      "dshield_targets": 11,
+      "dshield_sources": 1,
+      "dshield_reports": 341,
+      "dshield_targets": 3,
       "ransomware_victims": 0,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -7604,8 +7625,8 @@
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
       "dshield_sources": 36,
-      "dshield_reports": 19078,
-      "dshield_targets": 802,
+      "dshield_reports": 19183,
+      "dshield_targets": 804,
       "ransomware_victims": 8,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
@@ -7619,9 +7640,9 @@
       "label": "Zimbabwe",
       "region": "Africa",
       "subregion": "Sub-Saharan Africa",
-      "dshield_sources": 33,
-      "dshield_reports": 19618,
-      "dshield_targets": 452,
+      "dshield_sources": 29,
+      "dshield_reports": 19544,
+      "dshield_targets": 418,
       "ransomware_victims": 7,
       "feodo_c2": 0,
       "feodo_c2_online": 0,
